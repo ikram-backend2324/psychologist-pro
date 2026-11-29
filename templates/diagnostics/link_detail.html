@@ -1,0 +1,50 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{{ link.title }}{% endblock %}
+{% block content %}
+<div class="container" style="padding:30px 0 60px">
+  <a class="small muted" href="{% url 'diagnostics:links' %}">← {% translate "Group links" %}</a>
+  <div class="grid grid-2" style="align-items:start;margin-top:14px">
+    <div class="card reveal">
+      <span class="chip {% if link.is_active %}chip-success{% else %}chip-warn{% endif %}">{% if link.is_active %}{% translate "Accepting answers" %}{% else %}{% translate "Closed" %}{% endif %}</span>
+      <h1 style="margin:10px 0 4px">{{ link.title }}</h1>
+      <p class="muted">{{ link.methodology.icon }} {{ link.methodology.title }}</p>
+      <div class="field" style="display:block;margin-top:14px"><label>{% translate "Link for the group" %}</label>
+        <div class="row" style="gap:8px"><input type="text" id="share-url" value="{{ url }}" readonly>
+        <button class="btn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('share-url').value);this.textContent='✓'">{% translate "Copy" %}</button></div>
+      </div>
+      <div class="stage-actions" style="margin-top:14px">
+        <form method="post" action="{% url 'diagnostics:link_toggle' link.pk %}">{% csrf_token %}<button class="btn btn-sm" type="submit">{% if link.is_active %}🔒 {% translate "Close the link" %}{% else %}🔓 {% translate "Open the link" %}{% endif %}</button></form>
+        {% if subs %}<a class="btn btn-sm btn-soft" href="?export=csv">⬇ {% translate "Export to Excel (CSV)" %}</a>{% endif %}
+      </div>
+    </div>
+    <div class="card center reveal">
+      <b>{% translate "QR code" %}</b>
+      <div style="background:#fff;border-radius:16px;display:inline-block;padding:8px;margin-top:10px">{{ qr|safe }}</div>
+      <p class="small muted">{% translate "Show it on the screen in class: students scan it with their phones." %}</p>
+    </div>
+  </div>
+
+  <div class="card reveal" style="margin-top:20px">
+    <h3>📋 {% translate "Results" %} ({{ subs|length }})</h3>
+    {% if subs %}
+      <div class="table-wrap"><table class="clean">
+        <thead><tr><th>{% translate "Full name" %}</th><th>{% translate "Class / group" %}</th><th>{% translate "Total score" %}</th>{% for t in scale_titles %}<th>{{ t }}</th>{% endfor %}<th>{% translate "Date" %}</th><th></th></tr></thead>
+        <tbody>
+          {% for s in subs %}
+            <tr>
+              <td><b>{{ s.display_name }}</b>{% if s.age %} <span class="small muted">({{ s.age }})</span>{% endif %}</td>
+              <td>{{ s.group_name }}</td>
+              {% with r=s.rows.0 %}<td><b>{{ r.score }}/{{ r.max }}</b>{% if r.label %}<br><span class="small muted">{{ r.label }}</span>{% endif %}</td>{% endwith %}
+              {% for t in scale_titles %}<td>{% for r in s.rows %}{% if r.title == t and not r.total %}{{ r.score }}/{{ r.max }}{% if r.label %}<br><span class="small muted">{{ r.label }}</span>{% endif %}{% endif %}{% endfor %}</td>{% endfor %}
+              <td class="small muted">{{ s.created_at|date:"d.m.Y H:i" }}</td>
+              <td><a class="btn btn-sm" href="{% url 'diagnostics:result' s.pk %}">{% translate "Report" %}</a></td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table></div>
+    {% else %}
+      <p class="muted">{% translate "No answers yet. Send the link or show the QR code to your group." %}</p>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

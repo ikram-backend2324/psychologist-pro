@@ -8,3 +8,4 @@ gunicorn==26.2.0
 requests==2.34.2
 python-dotenv==1.2.4
 polib==1.2.0
+segno==1.6.6

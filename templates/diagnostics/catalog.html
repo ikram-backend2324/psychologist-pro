@@ -1,0 +1,43 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "Psychodiagnostics" %}{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="page-head reveal">
+    <span class="eyebrow"><span class="dot"></span>{% translate "Scientific methods" %}</span>
+    <h1>{% translate "Psychodiagnostics catalogue" %}</h1>
+    <p>{% translate "Scientific tests in one place. The result is calculated instantly, with a report you can save as PDF." %}</p>
+    {% if can_manage %}<p style="margin-top:14px"><a class="btn btn-primary" href="{% url 'diagnostics:links' %}">🔗 {% translate "My group links and results" %}</a></p>{% endif %}
+  </div>
+
+  <form class="filters reveal" method="get" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+    <div class="filter-chips">
+      <a class="cat-pill {% if not area %}active{% endif %}" href="?{% if query %}q={{ query|urlencode }}{% endif %}">✨ {% translate "All" %} <b>{{ total }}</b></a>
+      {% for a in areas %}<a class="cat-pill {% if area == a.code %}active{% endif %}" href="?area={{ a.code }}{% if query %}&q={{ query|urlencode }}{% endif %}">{{ a.label }} <b>{{ a.count }}</b></a>{% endfor %}
+    </div>
+    <span class="spacer"></span>
+    {% if area %}<input type="hidden" name="area" value="{{ area }}">{% endif %}
+    <input type="search" name="q" value="{{ query }}" placeholder="{% translate 'Search a test…' %}" style="max-width:260px">
+  </form>
+
+  <div class="grid grid-3" style="padding:26px 0 60px">
+    {% for m in items %}
+      <div class="card card-hover practice-card reveal">
+        <div class="practice-icon grad g-{{ m.color }}">{{ m.icon }}</div>
+        <div class="practice-body">
+          <span class="kind">{{ m.get_area_display }} · {{ m.question_count }} {% translate "questions" %} · ~{{ m.minutes }} {% translate "min" %}</span>
+          <h3>{{ m.title }}</h3>
+          {% if m.method_author %}<span class="small muted">{{ m.method_author }}</span>{% endif %}
+          <p class="small muted" style="margin-top:6px">{{ m.summary }}</p>
+        </div>
+        <div class="practice-foot" style="gap:8px;flex-wrap:wrap">
+          {% if m.is_self_test %}<a class="btn btn-primary btn-sm" href="{% url 'diagnostics:take' m.slug %}">{% translate "Take the test" %}</a>{% endif %}
+          {% if can_manage %}<a class="btn btn-soft btn-sm" href="{% url 'diagnostics:links' %}?m={{ m.pk }}">🔗 {% translate "Group link" %}</a>{% endif %}
+          <a class="btn btn-ghost btn-sm" href="{{ m.get_absolute_url }}">{% translate "Details" %}</a>
+        </div>
+      </div>
+    {% empty %}
+      <div class="empty card" style="grid-column:1/-1"><span class="e">🧩</span>{% translate "No tests found." %}</div>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

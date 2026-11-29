@@ -10,6 +10,7 @@ urlpatterns = [
     path("i18n/", include("django.conf.urls.i18n")),
     path("accounts/", include("accounts.urls")),
     path("topics/", include("learning.urls")),
+    path("", include("diagnostics.urls")),
     path("", include("care.urls")),
     path("", include("core.urls")),
 ]

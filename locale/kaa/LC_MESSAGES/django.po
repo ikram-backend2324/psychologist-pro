@@ -42,6 +42,9 @@ msgid "Accept to start working together. You will see this client's progress."
 msgstr ""
 "Birge islewdi baslaw ushın qabıl etiń. Klienttiń nátiyjelerin kóresiz."
 
+msgid "Accepting answers"
+msgstr "Juwaplar qabıl etilip atır"
+
 msgid "Account"
 msgstr "Akkaunt"
 
@@ -78,6 +81,9 @@ msgstr "Hámmesi"
 
 msgid "All psychologists"
 msgstr "Barlıq psixologlar"
+
+msgid "All results of the group"
+msgstr "Topardıń barlıq nátiyjeleri"
 
 msgid "All topics"
 msgstr "Barlıq temalar"
@@ -121,6 +127,9 @@ msgstr "Siz psixologsız ba?"
 
 msgid "August"
 msgstr "Avgust"
+
+msgid "Author of the method"
+msgstr "Metodika avtorı"
 
 msgid "Average test score"
 msgstr "Ortasha test nátiyjesi"
@@ -180,6 +189,9 @@ msgstr "Usı psixologtı tańlaw"
 msgid "Choose your psychologist"
 msgstr "Óz psixologıńızdı tańlań"
 
+msgid "Class / group"
+msgstr "Klass / topar"
+
 msgid "Client"
 msgstr "Klient"
 
@@ -195,8 +207,14 @@ msgstr "Jabıw"
 msgid "Close conversation"
 msgstr "Sáwbetti jabıw"
 
+msgid "Close the link"
+msgstr "Siltemeni jabıw"
+
 msgid "Close this conversation?"
 msgstr "Bul sáwbet jabılsın ba?"
+
+msgid "Closed"
+msgstr "Jabılǵan"
 
 msgid "Comma separated, used to suggest related topics."
 msgstr "Útir menen ajıratıń — uqsas temalardı usınıw ushın."
@@ -240,11 +258,23 @@ msgstr "Toqtaǵan jerińizden dawam etiń."
 msgid "Continue your conversation in the private chat."
 msgstr "Sáwbetti jeke chatta dawam ettiriń."
 
+msgid "Copy"
+msgstr "Kóshirip alıw"
+
 msgid "Course topic"
 msgstr "Kurs teması"
 
+msgid "Create a group link"
+msgstr "Topar ushın silteme jaratıw"
+
+msgid "Create a new link"
+msgstr "Jańa silteme jaratıw"
+
 msgid "Create account"
 msgstr "Akkaunt jaratıw"
+
+msgid "Create link"
+msgstr "Silteme jaratıw"
 
 msgid "Create one"
 msgstr "Jaratıw"
@@ -268,6 +298,9 @@ msgstr "Kúnlik nátiyje"
 msgid "Dashboard"
 msgstr "Kabinet"
 
+msgid "Date"
+msgstr "Sáne"
+
 msgid "December"
 msgstr "Dekabr"
 
@@ -277,6 +310,9 @@ msgstr "Biykarlaw"
 msgid "Declined"
 msgstr "Biykarlanǵan"
 
+msgid "Details"
+msgstr "Tolıǵıraq"
+
 msgid ""
 "Discover yourself with tests, and practise solutions in interactive games."
 msgstr ""
@@ -285,6 +321,9 @@ msgstr ""
 
 msgid "Done"
 msgstr "Orınlandı"
+
+msgid "Download PDF"
+msgstr "PDF júklep alıw"
 
 msgid "Draft"
 msgstr "Qaralama"
@@ -305,6 +344,15 @@ msgstr "Ózgertiw"
 msgid "Email"
 msgstr "Email"
 
+msgid "Emotional intelligence"
+msgstr "Emocional intellekt"
+
+msgid "Empathy"
+msgstr "Empatiya"
+
+msgid "Empty = total score."
+msgstr "Bos = ulıwma ball."
+
 msgid "Ended"
 msgstr "Juwmaqlanǵan"
 
@@ -323,6 +371,9 @@ msgstr ""
 msgid "Exhale"
 msgstr "Dem shıǵarıń"
 
+msgid "Export to Excel (CSV)"
+msgstr "Excel’ge júklew (CSV)"
+
 msgid "February"
 msgstr "Fevral"
 
@@ -331,6 +382,9 @@ msgstr "Jasıńız benen isleytuǵın qánigeni tabıń hám jeke chatta sóyles
 
 msgid "Find your topic"
 msgstr "Óz temańızdı tabıń"
+
+msgid "Finish the test"
+msgstr "Testti juwmaqlaw"
 
 msgid "First name"
 msgstr "Atı"
@@ -343,6 +397,9 @@ msgstr "Kartalar oyını"
 
 msgid "For any age"
 msgstr "Qálegen jas ushın"
+
+msgid "For example: 2nd year, group 201"
+msgstr "Mısalı: 2-kurs, 201-topar"
 
 msgid "For example: I often feel anxious before exams…"
 msgstr "Mısalı: imtixanlar aldında jiyi qáweterlenemen…"
@@ -364,6 +421,9 @@ msgstr "Ju"
 
 msgid "Fri"
 msgstr "Ju"
+
+msgid "Full name"
+msgstr "F.A.Á."
 
 msgid "Games"
 msgstr "Oyınlar"
@@ -411,6 +471,15 @@ msgstr "Ájayıp tańlaw!"
 msgid "Great result!"
 msgstr "Ájayıp nátiyje!"
 
+msgid "Group link"
+msgstr "Topar siltemesi"
+
+msgid "Group links"
+msgstr "Topar siltemeleri"
+
+msgid "Group name"
+msgstr "Topar atı"
+
 msgid "Groups"
 msgstr "Toparlar"
 
@@ -419,6 +488,9 @@ msgstr "Sálem,"
 
 msgid "Helps us suggest psychologists who work with your age."
 msgstr "Jasıńızǵa say psixologlardı usınıwımızǵa járdem beredi."
+
+msgid "High"
+msgstr "Joqarı"
 
 msgid "History"
 msgstr "Tariyx"
@@ -452,6 +524,11 @@ msgstr "Ózimdi bilgim keledi, test tapsırıp, rawajlanǵım keledi."
 
 msgid "I work with"
 msgstr "Kimler menen isleymen"
+
+msgid ""
+"If off, the test is only available through a psychologist's group link."
+msgstr ""
+"Óshirilse, test tek psixolog jibergen topar siltemesi arqalı ashıladı."
 
 msgid "In 3 days"
 msgstr "3 kúnnen keyin"
@@ -501,6 +578,13 @@ msgstr "Sońǵı test nátiyjeleri"
 msgid "Learners"
 msgstr "Oqıwshılar"
 
+msgid ""
+"Leave empty to use the methodology's options. One option per line as “answer"
+" | points”."
+msgstr ""
+"Metodikanıń variantların qollanıw ushın bos qaldırıń. Hár qatarda bir "
+"variant: “juwap | ball”."
+
 msgid "Lesson"
 msgstr "Sabaq"
 
@@ -513,6 +597,9 @@ msgstr ""
 " bir karta «aldı | artı». Jaǵday oyını: kirisiw teksti; jaǵdaylar soraw "
 "retinde qosıladı."
 
+msgid "Link for the group"
+msgstr "Topar ushın silteme"
+
 msgid "Log in"
 msgstr "Kiriw"
 
@@ -521,6 +608,9 @@ msgstr "Shıǵıw"
 
 msgid "Look and placement"
 msgstr "Kórinis hám jaylasıw"
+
+msgid "Low"
+msgstr "Tómen"
 
 msgid "Made to keep you motivated"
 msgstr "Motivaciyańızdı saqlaw ushın jaratılǵan"
@@ -540,11 +630,20 @@ msgstr "Mart"
 msgid "May"
 msgstr "May"
 
+msgid "Medium"
+msgstr "Ortasha"
+
 msgid "Menu"
 msgstr "Menyu"
 
 msgid "Messages"
 msgstr "Xabarlar"
+
+msgid "Methodologies"
+msgstr "Metodikalar"
+
+msgid "Methodology"
+msgstr "Metodika"
 
 msgid "Mint"
 msgstr "Jalbız"
@@ -563,6 +662,12 @@ msgstr "Kewil-kúy, sońǵı 14 kún"
 
 msgid "My clients"
 msgstr "Klientlerim"
+
+msgid "My group links and results"
+msgstr "Topar siltemelerim hám nátiyjeler"
+
+msgid "My links"
+msgstr "Meniń siltemelerim"
 
 msgid "My psychologist"
 msgstr "Meniń psixologım"
@@ -603,12 +708,18 @@ msgstr "Akkauntıńız joq pa?"
 msgid "No answers yet."
 msgstr "Házirshe juwaplar joq."
 
+msgid "No answers yet. Send the link or show the QR code to your group."
+msgstr "Ele juwaplar joq. Siltemeni jiberiń yamasa QR kodtı toparǵa kórsetiń."
+
 msgid "No clients yet. Complete your profile so clients can find you."
 msgstr ""
 "Házirshe klientler joq. Klientler sizdi tabıwı ushın profildi toltırıń."
 
 msgid "No free slots"
 msgstr "Bos orın joq"
+
+msgid "No links yet."
+msgstr "Ele siltemeler joq."
 
 msgid "No messages yet"
 msgstr "Házirshe xabar joq"
@@ -622,6 +733,9 @@ msgstr "Eskertpeler joq. Temanı toqtatqanda waqıt tańlań — biz eskertemiz.
 
 msgid "No results yet."
 msgstr "Házirshe nátiyjeler joq."
+
+msgid "No tests found."
+msgstr "Testler tabılmadı."
 
 msgid "None available"
 msgstr "Hesh nárse joq"
@@ -647,12 +761,22 @@ msgstr "Oktyabr"
 msgid "Okay"
 msgstr "Normal"
 
+msgid "One book or article per line."
+msgstr "Hár qatarda bir kitap yamasa maqala."
+
 msgid ""
 "One option per line as “answer | points”, e.g. “Often | 2”. In a situation "
 "game add feedback: “answer | points | feedback”."
 msgstr ""
 "Hár qatarda bir variant: «juwap | ball», mısalı «Kóbinese | 2». Jaǵday "
 "oyınında túsinik qosıń: «juwap | ball | túsinik»."
+
+msgid ""
+"One option per line as “answer | points”. Used by every question that has no"
+" options of its own."
+msgstr ""
+"Hár qatarda bir variant: “juwap | ball”. Óz variantları joq barlıq sorawlar "
+"ushın qollanıladı."
 
 msgid "Only clients can choose a psychologist."
 msgstr "Tek klientler psixolog tańlay aladı."
@@ -666,11 +790,20 @@ msgstr "Chattı ashıw"
 msgid "Open studio"
 msgstr "Studiyanı ashıw"
 
+msgid "Open the link"
+msgstr "Siltemeni ashıw"
+
 msgid "Or pick date and time"
 msgstr "Yamasa sáne hám waqıttı tańlań"
 
 msgid "Or try a related topic:"
 msgstr "Yamasa uqsas temanı sınap kóriń:"
+
+msgid "Other"
+msgstr "Basqa"
+
+msgid "Other tests"
+msgstr "Basqa testler"
 
 msgid "Password"
 msgstr "Parol"
@@ -680,6 +813,9 @@ msgstr "Paroldi tastıyıqlań"
 
 msgid "Pause & remind me"
 msgstr "Toqtatıw hám eskertiw"
+
+msgid "Personality"
+msgstr "Shaxs"
 
 msgid "Phone calendar"
 msgstr "Telefon kalendarı"
@@ -709,6 +845,9 @@ msgid ""
 msgstr ""
 "Durıs %(username)s hám paroldi kiritiń. Eki maydan da úlken-kishi háriplerdi"
 " ajıratadı."
+
+msgid "Please enter your name."
+msgstr "Atıńızdı kiritiń."
 
 msgid "Please tell clients what you specialize in."
 msgstr "Klientlerge qánigeligińizdi kórsetiń."
@@ -742,6 +881,12 @@ msgstr "Profil saqlandı."
 msgid "Progress"
 msgstr "Nátiyje"
 
+msgid "Psychodiagnostics"
+msgstr "Psixodiagnostika"
+
+msgid "Psychodiagnostics catalogue"
+msgstr "Psixodiagnostika katalogı"
+
 msgid "Psychologist"
 msgstr "Psixolog"
 
@@ -762,6 +907,9 @@ msgstr "Haqıyqıy psixologlar tayarlaǵan temalar, testler hám oyınlar."
 
 msgid "Published"
 msgstr "Jariyalanǵan"
+
+msgid "QR code"
+msgstr "QR kod"
 
 msgid "Ready?"
 msgstr "Tayarsız ba?"
@@ -811,6 +959,9 @@ msgstr "Eskertpeler"
 msgid "Remove"
 msgstr "Óshiriw"
 
+msgid "Report"
+msgstr "Esabat"
+
 msgid "Request"
 msgstr "Soraw"
 
@@ -824,6 +975,12 @@ msgid "Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only."
 msgstr ""
 "Mindetli. 150 belgiden aspawı kerek. Tek háripler, sanlar hám @/./+/-/_ "
 "belgileri."
+
+msgid "Result"
+msgstr "Nátiyje"
+
+msgid "Results"
+msgstr "Nátiyjeler"
 
 msgid "Resume"
 msgstr "Dawam ettiriw"
@@ -880,8 +1037,24 @@ msgstr "Sálemlesiń hám ne ústinde islegińiz keletuǵının jazıń."
 msgid "Scientific basis"
 msgstr "Ilimiy tiykar"
 
+msgid "Scientific methods"
+msgstr "Ilimiy metodikalar"
+
+msgid "Scientific sources"
+msgstr "Ilimiy derekler"
+
+msgid ""
+"Scientific tests in one place. The result is calculated instantly, with a "
+"report you can save as PDF."
+msgstr ""
+"Ilimiy testler bir jerde. Nátiyje birden esaplanadı, esabattı PDF etip "
+"saqlawǵa boladı."
+
 msgid "Search"
 msgstr "Izlew"
+
+msgid "Search a test…"
+msgstr "Test izlew…"
 
 msgid "Search topics…"
 msgstr "Temalardı izlew…"
@@ -898,11 +1071,21 @@ msgstr "Nátiyjelerińizdi kóriń, oylanıń hám qaytıw ushın eskertpeler al
 msgid "Send"
 msgstr "Jiberiw"
 
+msgid ""
+"Send one link to a class, course or team. Everyone takes the test, and the "
+"results come to you only."
+msgstr ""
+"Bir siltemeni klass, kurs yamasa jamaátke jiberiń. Hámme test tapsıradı, "
+"nátiyjeler tek sizge keledi."
+
 msgid "Send request"
 msgstr "Soraw jiberiw"
 
 msgid "Seniors (60+)"
 msgstr "Jası úlkenler (60+)"
+
+msgid "Sent by"
+msgstr "Jiberiwshi"
 
 msgid "September"
 msgstr "Sentyabr"
@@ -912,6 +1095,12 @@ msgstr "Eskertpe qoyıw"
 
 msgid "Show everyone"
 msgstr "Hámmesin kórsetiw"
+
+msgid "Show it on the screen in class: students scan it with their phones."
+msgstr "Sabaqta ekranda kórsetiń: studentler telefonı menen skanerleydi."
+
+msgid "Show the result to the respondent"
+msgstr "Nátiyjeni tapsırıwshıǵa kórsetiw"
 
 msgid "Sign up as a client or as a psychologist — it takes a minute."
 msgstr "Klient yamasa psixolog retinde dizimnen ótiń — bir minut waqıt aladı."
@@ -971,6 +1160,9 @@ msgstr ""
 "Yarım jolda toqtadıńız ba? Waqıt tańlań, kalendarǵa qosıń — biz sizdi "
 "qaytaramız."
 
+msgid "Stress and anxiety"
+msgstr "Stress hám qáweter"
+
 msgid "Studio (admin panel)"
 msgstr "Studiya (admin panel)"
 
@@ -1018,6 +1210,9 @@ msgstr "Test"
 msgid "Test completed"
 msgstr "Test tapsırıldı"
 
+msgid "Test result"
+msgstr "Test nátiyjesi"
+
 msgid "Test results"
 msgstr "Test nátiyjeleri"
 
@@ -1036,8 +1231,14 @@ msgstr "Tapsırılǵan testler"
 msgid "Tests with clear results"
 msgstr "Anıq nátiyjeli testler"
 
+msgid "Texts"
+msgstr "Tekstler"
+
 msgid "Th"
 msgstr "Pi"
+
+msgid "Thank you!"
+msgstr "Raxmet!"
 
 msgid "Thanks! Your mood is saved."
 msgstr "Raxmet! Kewil-kúyińiz saqlandı."
@@ -1055,8 +1256,24 @@ msgstr "Sáwbet jabıldı."
 msgid "The lessons of this topic are based on these scientific sources:"
 msgstr "Bul temanıń sabaqları tómendegi ilimiy dereklerge tiykarlanǵan:"
 
+msgid "The link is closed"
+msgstr "Silteme jabılǵan"
+
+msgid "The link is closed. New answers are not accepted."
+msgstr "Silteme jabıldı. Jańa juwaplar qabıl etilmeydi."
+
+msgid "The link is open again."
+msgstr "Silteme qayta ashıldı."
+
+msgid "The link is ready. Send it to your group."
+msgstr "Silteme tayın. Onı toparıńızǵa jiberiń."
+
 msgid "The password is too similar to the %(verbose_name)s."
 msgstr "Parol «%(verbose_name)s» ǵa júdá uqsas."
+
+msgid ""
+"The result of a test is not a diagnosis. Discuss it with a psychologist."
+msgstr "Test nátiyjesi diagnoz emes. Onı psixolog penen talqılań."
 
 msgid "The scientific basis of the topic: one book or article per line."
 msgstr "Temanıń ilimiy tiykarı: hár qatarda bir kitap yamasa maqala."
@@ -1107,6 +1324,14 @@ msgid ""
 msgstr ""
 "Bul psixolog házir jańa klientlerdi qabıl etpeydi. Basqa qánigeni tańlań."
 
+msgid "This test is taken through a psychologist's group link."
+msgstr "Bul test psixolog jibergen topar siltemesi arqalı tapsırıladı."
+
+msgid ""
+"This test no longer accepts answers. Ask your psychologist for a new link."
+msgstr ""
+"Bul test endi juwap qabıl etpeydi. Psixologıńızdan jańa silteme sorań."
+
 msgid "This topic has no steps yet."
 msgstr "Bul temada ele qádemler joq."
 
@@ -1149,6 +1374,9 @@ msgid ""
 msgstr ""
 "Psixologlar tayarlaǵan temalar, testler hám oyınlar — ózińizdi qádemme-qádem"
 " túsiniwdi úyreniń."
+
+msgid "Total score"
+msgstr "Ulıwma ball"
 
 msgid "Tu"
 msgstr "Si"
@@ -1220,6 +1448,9 @@ msgstr ""
 msgid "Well done!"
 msgstr "Barekella!"
 
+msgid "What it measures"
+msgstr "Neni ólsheydi"
+
 msgid "What to learn next"
 msgstr "Keyin neni úyreniwge boladı"
 
@@ -1281,6 +1512,17 @@ msgstr "Jas toparıńız"
 msgid "Your answer"
 msgstr "Sizdiń juwabıńız"
 
+msgid ""
+"Your answers are confidential: only the psychologist who sent the link sees "
+"the result."
+msgstr ""
+"Juwaplarıńız qupıya: nátiyjeni tek siltemeni jibergen psixolog kóredi."
+
+msgid ""
+"Your answers have been sent to the psychologist. They will discuss the "
+"result with you."
+msgstr "Juwaplarıńız psixologqa jiberildi. Ol nátiyjeni siz benen talqılaydı."
+
 msgid "Your password can’t be a commonly used password."
 msgstr "Parol keń tarqalǵan parol bolmawı kerek."
 
@@ -1311,8 +1553,14 @@ msgstr "Nátiyjeńiz"
 msgid "about"
 msgstr "óz haqqında"
 
+msgid "accepting answers"
+msgstr "juwaplar qabıl etiledi"
+
 msgid "accepts new clients"
 msgstr "jańa klientlerdi qabıl etedi"
+
+msgid "age"
+msgstr "jas"
 
 msgid "age group"
 msgstr "jas toparı"
@@ -1323,11 +1571,26 @@ msgstr "juwap"
 msgid "answer options"
 msgstr "juwap variantları"
 
+msgid "answer options for every question"
+msgstr "barlıq sorawlar ushın juwap variantları"
+
+msgid "answers"
+msgstr "juwap"
+
+msgid "area"
+msgstr "baǵdar"
+
+msgid "author of the method"
+msgstr "metodika avtorı"
+
 msgid "categories"
 msgstr "kategoriyalar"
 
 msgid "category"
 msgstr "kategoriya"
+
+msgid "class / group"
+msgstr "klass / topar"
 
 msgid "clients"
 msgstr "klient"
@@ -1350,6 +1613,12 @@ msgstr "cikller"
 msgid "description"
 msgstr "táriyp"
 
+msgid "diagnostic result"
+msgstr "diagnostika nátiyjesi"
+
+msgid "diagnostic results"
+msgstr "diagnostika nátiyjeleri"
+
 msgid "done"
 msgstr "orınlandı"
 
@@ -1368,6 +1637,21 @@ msgstr "jazılıwlar"
 msgid "exhale (s)"
 msgstr "dem shıǵarıw (s)"
 
+msgid "from (points)"
+msgstr "dan (ball)"
+
+msgid "full name"
+msgstr "F.A.Á."
+
+msgid "group link"
+msgstr "topar siltemesi"
+
+msgid "group links"
+msgstr "topar siltemeleri"
+
+msgid "group name"
+msgstr "topar atı"
+
 msgid "hold (s)"
 msgstr "uslap turıw (s)"
 
@@ -1377,6 +1661,12 @@ msgstr "belgi (emoji)"
 msgid "inhale (s)"
 msgstr "dem alıw (s)"
 
+msgid "instruction for the respondent"
+msgstr "tapsırıwshı ushın kórsetpe"
+
+msgid "interpretation and recommendations"
+msgstr "túsindirme hám usınıslar"
+
 msgid "level"
 msgstr "dáreje"
 
@@ -1385,6 +1675,9 @@ msgstr "maksimum"
 
 msgid "message"
 msgstr "xabar"
+
+msgid "methodology"
+msgstr "metodika"
 
 msgid "min"
 msgstr "min"
@@ -1437,6 +1730,12 @@ msgstr "eskertpeler"
 msgid "result"
 msgstr "nátiyje"
 
+msgid "result band"
+msgstr "nátiyje aralıǵı"
+
+msgid "result bands"
+msgstr "nátiyje aralıqları"
+
 msgid "result: high score"
 msgstr "nátiyje: joqarı ball"
 
@@ -1446,8 +1745,17 @@ msgstr "nátiyje: tómen ball"
 msgid "result: medium score"
 msgstr "nátiyje: orta ball"
 
+msgid "reverse scored"
+msgstr "keri esaplanadı"
+
 msgid "role"
 msgstr "rol"
+
+msgid "scale"
+msgstr "shkala"
+
+msgid "scales"
+msgstr "shkalalar"
 
 msgid "scientific sources"
 msgstr "ilimiy derekler"
@@ -1457,6 +1765,9 @@ msgstr "ball"
 
 msgid "short summary"
 msgstr "qısqa táriyp"
+
+msgid "show the result to the respondent"
+msgstr "nátiyjeni tapsırıwshıǵa kórsetiw"
 
 msgid "situations"
 msgstr "jaǵday"
@@ -1500,6 +1811,9 @@ msgstr "test nátiyjeleri"
 msgid "title"
 msgstr "ataw"
 
+msgid "to (points)"
+msgstr "ǵa shekem (ball)"
+
 msgid "topic"
 msgstr "tema"
 
@@ -1514,6 +1828,9 @@ msgstr "paydalanıwshı"
 
 msgid "username"
 msgstr "paydalanıwshı atı"
+
+msgid "users can take it themselves"
+msgstr "paydalanıwshılar ózi tapsıra aladı"
 
 msgid "verified psychologist"
 msgstr "tastıyıqlanǵan psixolog"

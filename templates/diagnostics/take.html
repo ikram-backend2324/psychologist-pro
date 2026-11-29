@@ -1,0 +1,37 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{{ m.title }}{% endblock %}
+{% block content %}
+<div class="container narrow" style="padding:30px 0 60px">
+  <div class="card reveal">
+    <span class="chip chip-primary">{{ m.icon }} {{ m.get_area_display }}</span>
+    <h1 style="margin:10px 0 4px">{{ m.title }}</h1>
+    {% if link %}<p class="muted">{% translate "Sent by" %}: {{ link.owner.display_name }} · {{ link.title }}</p>{% endif %}
+    {% if m.instruction %}<div class="interpret band-mid" style="margin:16px 0">{{ m.instruction|linebreaksbr }}</div>{% endif %}
+    {% if link and not link.show_result %}<p class="small muted">🔒 {% translate "Your answers are confidential: only the psychologist who sent the link sees the result." %}</p>{% endif %}
+    {% if errors.answers %}<div class="non-field-errors">{{ errors.answers }}</div>{% endif %}
+
+    <form method="post" data-quiz>{% csrf_token %}
+      {% if link %}
+        <div class="form-grid" style="margin:18px 0">
+          <div class="field"><label>{% translate "Full name" %} *</label><input type="text" name="name" value="{{ form.name }}" required maxlength="160">{% if errors.name %}<div class="errors">{{ errors.name }}</div>{% endif %}</div>
+          <div class="field"><label>{% translate "Class / group" %}</label><input type="text" name="group" value="{{ form.group|default:link.title }}" maxlength="100"></div>
+          <div class="field"><label>{% translate "Age" %}</label><input type="text" name="age" value="{{ form.age }}" inputmode="numeric" maxlength="3"></div>
+        </div>
+      {% endif %}
+      {% for q in questions %}
+        <div class="question">
+          <h4><span class="qn">{{ forloop.counter }}.</span> {{ q.text }}</h4>
+          <div class="options">
+            {% for o in q.option_list %}<label class="option"><input type="radio" name="q{{ q.id }}" value="{{ o.index }}" required><span class="box">{{ o.label }}</span></label>{% endfor %}
+          </div>
+        </div>
+      {% endfor %}
+      <div class="stage-actions">
+        <span class="quiz-counter">{% translate "Answered" %}: <b>0</b> / {{ questions|length }}</span>
+        <span class="spacer"></span>
+        <button class="btn btn-primary btn-lg" type="submit" disabled>{% translate "Finish the test" %} →</button>
+      </div>
+    </form>
+  </div>
+</div>
+{% endblock %}

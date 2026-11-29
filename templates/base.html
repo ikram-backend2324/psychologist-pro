@@ -26,7 +26,7 @@
   <div class="ambient" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
   <div class="grain" aria-hidden="true"></div>
 
-  {% url 'core:home' as home_url %}{% url 'learning:catalog' as catalog_url %}{% url 'care:psychologists' as psy_url %}{% url 'accounts:dashboard' as dash_url %}{% url 'core:practice' as practice_url %}{% url 'care:inbox' as inbox_url %}
+  {% url 'core:home' as home_url %}{% url 'learning:catalog' as catalog_url %}{% url 'care:psychologists' as psy_url %}{% url 'accounts:dashboard' as dash_url %}{% url 'core:practice' as practice_url %}{% url 'care:inbox' as inbox_url %}{% url 'diagnostics:catalog' as diag_url %}
   <header class="nav">
     <div class="container">
       <a href="{{ home_url }}" class="brand" aria-label="Ruhiyat">
@@ -37,6 +37,7 @@
         <a href="{{ catalog_url }}" class="{% if request.path|slice:':8' == '/topics/' %}active{% endif %}">{% translate "Topics" %}</a>
         <a href="{{ psy_url }}" class="{% if request.path|slice:':15' == psy_url %}active{% endif %}">{% translate "Psychologists" %}</a>
         <a href="{{ practice_url }}" class="{% if request.path == practice_url %}active{% endif %}">{% translate "Tests & games" %}</a>
+        <a href="{{ diag_url }}" class="{% if request.path|slice:':13' == diag_url %}active{% endif %}">{% translate "Psychodiagnostics" %}</a>
         {% if user.is_authenticated %}<a href="{{ dash_url }}" class="{% if request.path == dash_url %}active{% endif %}">{% translate "Dashboard" %}</a>{% endif %}
       </nav>
       <div class="nav-actions">
@@ -106,6 +107,7 @@
       <a class="link" href="{{ catalog_url }}">🧭 {% translate "Topics" %}</a>
       <a class="link" href="{{ psy_url }}">🧑‍⚕️ {% translate "Psychologists" %}</a>
       <a class="link" href="{{ practice_url }}">🎮 {% translate "Tests & games" %}</a>
+      <a class="link" href="{{ diag_url }}">🧩 {% translate "Psychodiagnostics" %}</a>
       {% if user.is_authenticated %}<a class="link" href="{{ inbox_url }}">💬 {% translate "Messages" %}{% if unread_messages_count %} <span class="unread-pill">{{ unread_messages_count }}</span>{% endif %}</a>{% endif %}
       {% if user.is_authenticated %}
         <a class="link" href="{% url 'accounts:profile' %}">👤 {% translate "Profile" %}</a>
@@ -151,6 +153,7 @@
           <a href="{{ catalog_url }}">{% translate "Topics" %}</a>
           <a href="{{ psy_url }}">{% translate "Psychologists" %}</a>
           <a href="{{ practice_url }}">{% translate "Tests & games" %}</a>
+          <a href="{{ diag_url }}">{% translate "Psychodiagnostics" %}</a>
           <a href="{% url 'accounts:register' %}?role=psychologist">{% translate "For psychologists" %}</a>
         </div>
         <div>

@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "Thank you!" %}{% endblock %}
+{% block content %}
+<div class="container narrow" style="padding:60px 0">
+  <div class="card center reveal">
+    <div style="font-size:3rem">💜</div>
+    <h1>{% translate "Thank you!" %}</h1>
+    <p class="muted">{% translate "Your answers have been sent to the psychologist. They will discuss the result with you." %}</p>
+  </div>
+</div>
+{% endblock %}

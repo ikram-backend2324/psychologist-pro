@@ -408,3 +408,7 @@ PLURAL = {
 from translations_care import CARE_TRANSLATIONS  # noqa: E402
 
 TRANSLATIONS.update(CARE_TRANSLATIONS)
+
+from translations_diag import DIAG_TRANSLATIONS  # noqa: E402
+
+TRANSLATIONS.update(DIAG_TRANSLATIONS)

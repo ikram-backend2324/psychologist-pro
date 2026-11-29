@@ -33,7 +33,7 @@ def collect():
         for pattern in TEMPLATE_PATTERNS:
             for m in pattern.finditer(text):
                 found.setdefault(m.group(1), set()).add(str(path.relative_to(ROOT)))
-    for app in ("accounts", "learning", "core", "care"):
+    for app in ("accounts", "learning", "core", "care", "diagnostics"):
         for path in (ROOT / app).rglob("*.py"):
             if "migrations" in path.parts or "management" in path.parts or path.name == "demo_content.py":
                 continue

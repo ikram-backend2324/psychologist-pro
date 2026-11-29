@@ -1,0 +1,47 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "Test result" %} · {{ m.title }}{% endblock %}
+{% block head %}
+<style>
+  .report-bar { height: 10px; border-radius: 99px; background: var(--surface-2); overflow: hidden; margin-top: 8px; }
+  .report-bar span { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--g1), var(--g2)); }
+  .report-row { padding: 16px 0; border-top: 1px solid var(--border); }
+  .report-meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px 18px; margin: 14px 0; }
+  @media print {
+    .nav, .footer, .drawer, .toasts, .ambient, .grain, .no-print, #confetti { display: none !important; }
+    body { background: #fff !important; color: #111 !important; }
+    .card { box-shadow: none !important; border: 0 !important; }
+    .report-row { break-inside: avoid; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+{% endblock %}
+{% block content %}
+<div class="container narrow" style="padding:30px 0 60px">
+  <div class="card reveal" id="report">
+    <div class="row"><span class="brand"><span class="brand-mark">♥</span> Ruhiyat</span><span class="spacer"></span><span class="small muted">{{ sub.created_at|date:"d.m.Y H:i" }}</span></div>
+    <h1 style="margin:16px 0 4px">{% translate "Test result" %}</h1>
+    <p class="muted">{{ m.icon }} {{ m.title }}{% if m.method_author %} · {{ m.method_author }}{% endif %}</p>
+    <div class="report-meta small">
+      <div><span class="muted">{% translate "Full name" %}</span><br><b>{{ sub.display_name }}</b></div>
+      {% if sub.group_name %}<div><span class="muted">{% translate "Class / group" %}</span><br><b>{{ sub.group_name }}</b></div>{% endif %}
+      {% if sub.age %}<div><span class="muted">{% translate "Age" %}</span><br><b>{{ sub.age }}</b></div>{% endif %}
+    </div>
+
+    {% for r in rows %}
+      <div class="report-row band-{{ r.level }}">
+        <div class="row"><b>{% if r.total %}📊 {% endif %}{{ r.title }}</b><span class="spacer"></span><b>{{ r.score }} / {{ r.max }}</b></div>
+        <div class="report-bar"><span style="width:{{ r.percent }}%"></span></div>
+        {% if r.label %}<p style="margin:10px 0 0"><span class="chip {% if r.level == 'high' %}chip-success{% elif r.level == 'low' %}chip-warn{% else %}chip-primary{% endif %}">{{ r.label }}</span></p>{% endif %}
+        {% if r.text %}<div class="interpret" style="margin-top:10px">{{ r.text|linebreaksbr }}</div>{% endif %}
+      </div>
+    {% endfor %}
+
+    <p class="small muted" style="margin-top:18px">{% translate "The result of a test is not a diagnosis. Discuss it with a psychologist." %}</p>
+    <div class="stage-actions no-print">
+      {% if is_specialist %}<a class="btn" href="{% url 'diagnostics:link_detail' sub.link_id %}">← {% translate "All results of the group" %}</a>{% else %}<a class="btn" href="{% url 'diagnostics:catalog' %}">← {% translate "Other tests" %}</a>{% endif %}
+      <span class="spacer"></span>
+      <button class="btn btn-primary" type="button" onclick="window.print()">📄 {% translate "Download PDF" %}</button>
+    </div>
+  </div>
+</div>
+{% endblock %}

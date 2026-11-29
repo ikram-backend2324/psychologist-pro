@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "The link is closed" %}{% endblock %}
+{% block content %}
+<div class="container narrow" style="padding:60px 0">
+  <div class="card center reveal">
+    <div style="font-size:3rem">🔒</div>
+    <h1>{% translate "The link is closed" %}</h1>
+    <p class="muted">{% translate "This test no longer accepts answers. Ask your psychologist for a new link." %}</p>
+  </div>
+</div>
+{% endblock %}

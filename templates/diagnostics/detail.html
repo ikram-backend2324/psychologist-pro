@@ -1,0 +1,31 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{{ m.title }}{% endblock %}
+{% block content %}
+<div class="container narrow" style="padding:30px 0 60px">
+  <a class="small muted" href="{% url 'diagnostics:catalog' %}">← {% translate "Psychodiagnostics catalogue" %}</a>
+  <div class="card reveal" style="margin-top:14px">
+    <div class="row" style="gap:16px;align-items:flex-start">
+      <div class="practice-icon grad g-{{ m.color }}">{{ m.icon }}</div>
+      <div>
+        <span class="chip chip-primary">{{ m.get_area_display }}</span>
+        <h1 style="margin:8px 0 4px">{{ m.title }}</h1>
+        {% if m.method_author %}<p class="muted">{% translate "Author of the method" %}: {{ m.method_author }}</p>{% endif %}
+        <p class="small muted">{{ m.question_count }} {% translate "questions" %} · ~{{ m.minutes }} {% translate "min" %}</p>
+      </div>
+    </div>
+    <div class="prose" style="margin-top:18px">{{ m.description|default:m.summary|linebreaks }}</div>
+    {% if scales %}
+      <h3 style="margin-top:20px">{% translate "What it measures" %}</h3>
+      <ul>{% for s in scales %}<li><b>{{ s.title }}</b>{% if s.description %} — {{ s.description }}{% endif %}</li>{% endfor %}</ul>
+    {% endif %}
+    {% if m.source_list %}
+      <div class="sources" style="margin-top:18px"><b>📚 {% translate "Scientific sources" %}</b><ul>{% for s in m.source_list %}<li>{{ s }}</li>{% endfor %}</ul></div>
+    {% endif %}
+    <div class="stage-actions" style="margin-top:20px">
+      {% if can_manage %}<a class="btn" href="{% url 'diagnostics:links' %}?m={{ m.pk }}">🔗 {% translate "Create a group link" %}</a>{% endif %}
+      <span class="spacer"></span>
+      {% if m.is_self_test %}<a class="btn btn-primary btn-lg" href="{% url 'diagnostics:take' m.slug %}">{% translate "Take the test" %} →</a>{% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}

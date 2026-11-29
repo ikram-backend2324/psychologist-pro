@@ -43,6 +43,9 @@ msgstr ""
 "Birga ishlashni boshlash uchun qabul qiling. Mijozning natijalarini "
 "ko‘rasiz."
 
+msgid "Accepting answers"
+msgstr "Javoblar qabul qilinmoqda"
+
 msgid "Account"
 msgstr "Hisob"
 
@@ -79,6 +82,9 @@ msgstr "Hammasi"
 
 msgid "All psychologists"
 msgstr "Barcha psixologlar"
+
+msgid "All results of the group"
+msgstr "Guruhning barcha natijalari"
 
 msgid "All topics"
 msgstr "Barcha mavzular"
@@ -122,6 +128,9 @@ msgstr "Siz psixologmisiz?"
 
 msgid "August"
 msgstr "Avgust"
+
+msgid "Author of the method"
+msgstr "Metodika muallifi"
 
 msgid "Average test score"
 msgstr "O‘rtacha test natijasi"
@@ -180,6 +189,9 @@ msgstr "Shu psixologni tanlash"
 msgid "Choose your psychologist"
 msgstr "Psixologingizni tanlang"
 
+msgid "Class / group"
+msgstr "Sinf / guruh"
+
 msgid "Client"
 msgstr "Mijoz"
 
@@ -195,8 +207,14 @@ msgstr "Yopish"
 msgid "Close conversation"
 msgstr "Suhbatni yopish"
 
+msgid "Close the link"
+msgstr "Havolani yopish"
+
 msgid "Close this conversation?"
 msgstr "Bu suhbat yopilsinmi?"
+
+msgid "Closed"
+msgstr "Yopilgan"
 
 msgid "Comma separated, used to suggest related topics."
 msgstr "Vergul bilan ajrating — o‘xshash mavzularni tavsiya qilish uchun."
@@ -240,11 +258,23 @@ msgstr "To‘xtagan joyingizdan davom eting."
 msgid "Continue your conversation in the private chat."
 msgstr "Suhbatni shaxsiy chatda davom ettiring."
 
+msgid "Copy"
+msgstr "Nusxalash"
+
 msgid "Course topic"
 msgstr "Kurs mavzusi"
 
+msgid "Create a group link"
+msgstr "Guruh uchun havola yaratish"
+
+msgid "Create a new link"
+msgstr "Yangi havola yaratish"
+
 msgid "Create account"
 msgstr "Hisob yaratish"
+
+msgid "Create link"
+msgstr "Havola yaratish"
 
 msgid "Create one"
 msgstr "Yaratish"
@@ -268,6 +298,9 @@ msgstr "Kunlik natija"
 msgid "Dashboard"
 msgstr "Kabinet"
 
+msgid "Date"
+msgstr "Sana"
+
 msgid "December"
 msgstr "Dekabr"
 
@@ -277,6 +310,9 @@ msgstr "Rad etish"
 msgid "Declined"
 msgstr "Rad etilgan"
 
+msgid "Details"
+msgstr "Batafsil"
+
 msgid ""
 "Discover yourself with tests, and practise solutions in interactive games."
 msgstr ""
@@ -285,6 +321,9 @@ msgstr ""
 
 msgid "Done"
 msgstr "Bajarildi"
+
+msgid "Download PDF"
+msgstr "PDF yuklab olish"
 
 msgid "Draft"
 msgstr "Qoralama"
@@ -305,6 +344,15 @@ msgstr "Tahrirlash"
 msgid "Email"
 msgstr "Email"
 
+msgid "Emotional intelligence"
+msgstr "Emotsional intellekt"
+
+msgid "Empathy"
+msgstr "Empatiya"
+
+msgid "Empty = total score."
+msgstr "Bo‘sh = umumiy ball."
+
 msgid "Ended"
 msgstr "Yakunlangan"
 
@@ -323,6 +371,9 @@ msgstr ""
 msgid "Exhale"
 msgstr "Nafas chiqaring"
 
+msgid "Export to Excel (CSV)"
+msgstr "Excel’ga yuklash (CSV)"
+
 msgid "February"
 msgstr "Fevral"
 
@@ -333,6 +384,9 @@ msgstr ""
 
 msgid "Find your topic"
 msgstr "O‘z mavzuingizni toping"
+
+msgid "Finish the test"
+msgstr "Testni yakunlash"
 
 msgid "First name"
 msgstr "Ism"
@@ -345,6 +399,9 @@ msgstr "Kartalar o‘yini"
 
 msgid "For any age"
 msgstr "Har qanday yosh uchun"
+
+msgid "For example: 2nd year, group 201"
+msgstr "Masalan: 2-kurs, 201-guruh"
 
 msgid "For example: I often feel anxious before exams…"
 msgstr "Masalan: imtihonlar oldidan tez-tez xavotirlanaman…"
@@ -366,6 +423,9 @@ msgstr "Ju"
 
 msgid "Fri"
 msgstr "Ju"
+
+msgid "Full name"
+msgstr "F.I.Sh."
 
 msgid "Games"
 msgstr "O‘yinlar"
@@ -413,6 +473,15 @@ msgstr "Ajoyib tanlov!"
 msgid "Great result!"
 msgstr "Ajoyib natija!"
 
+msgid "Group link"
+msgstr "Guruh havolasi"
+
+msgid "Group links"
+msgstr "Guruh havolalari"
+
+msgid "Group name"
+msgstr "Guruh nomi"
+
 msgid "Groups"
 msgstr "Guruhlar"
 
@@ -421,6 +490,9 @@ msgstr "Salom,"
 
 msgid "Helps us suggest psychologists who work with your age."
 msgstr "Yoshingizga mos psixologlarni tavsiya qilishimizga yordam beradi."
+
+msgid "High"
+msgstr "Yuqori"
 
 msgid "History"
 msgstr "Tarix"
@@ -454,6 +526,11 @@ msgstr "O‘zimni bilmoqchiman, test topshirib, o‘smoqchiman."
 
 msgid "I work with"
 msgstr "Kimlar bilan ishlayman"
+
+msgid ""
+"If off, the test is only available through a psychologist's group link."
+msgstr ""
+"O‘chirilsa, test faqat psixolog yuborgan guruh havolasi orqali ochiladi."
 
 msgid "In 3 days"
 msgstr "3 kundan keyin"
@@ -503,6 +580,13 @@ msgstr "So‘nggi test natijalari"
 msgid "Learners"
 msgstr "O‘quvchilar"
 
+msgid ""
+"Leave empty to use the methodology's options. One option per line as “answer"
+" | points”."
+msgstr ""
+"Metodikaning variantlarini ishlatish uchun bo‘sh qoldiring. Har qatorda "
+"bitta variant: “javob | ball”."
+
 msgid "Lesson"
 msgstr "Dars"
 
@@ -515,6 +599,9 @@ msgstr ""
 "qatorda bitta karta «old | orqa». Vaziyat o‘yini: kirish matni; vaziyatlar "
 "savol sifatida qo‘shiladi."
 
+msgid "Link for the group"
+msgstr "Guruh uchun havola"
+
 msgid "Log in"
 msgstr "Kirish"
 
@@ -523,6 +610,9 @@ msgstr "Chiqish"
 
 msgid "Look and placement"
 msgstr "Ko‘rinish va joylashuv"
+
+msgid "Low"
+msgstr "Past"
 
 msgid "Made to keep you motivated"
 msgstr "Motivatsiyangizni saqlash uchun yaratilgan"
@@ -542,11 +632,20 @@ msgstr "Mart"
 msgid "May"
 msgstr "May"
 
+msgid "Medium"
+msgstr "O‘rtacha"
+
 msgid "Menu"
 msgstr "Menyu"
 
 msgid "Messages"
 msgstr "Xabarlar"
+
+msgid "Methodologies"
+msgstr "Metodikalar"
+
+msgid "Methodology"
+msgstr "Metodika"
 
 msgid "Mint"
 msgstr "Yalpiz"
@@ -565,6 +664,12 @@ msgstr "Kayfiyat, so‘nggi 14 kun"
 
 msgid "My clients"
 msgstr "Mijozlarim"
+
+msgid "My group links and results"
+msgstr "Guruh havolalarim va natijalar"
+
+msgid "My links"
+msgstr "Mening havolalarim"
 
 msgid "My psychologist"
 msgstr "Mening psixologim"
@@ -605,12 +710,19 @@ msgstr "Hisobingiz yo‘qmi?"
 msgid "No answers yet."
 msgstr "Hozircha javoblar yo‘q."
 
+msgid "No answers yet. Send the link or show the QR code to your group."
+msgstr ""
+"Hali javoblar yo‘q. Havolani yuboring yoki QR kodni guruhga ko‘rsating."
+
 msgid "No clients yet. Complete your profile so clients can find you."
 msgstr ""
 "Hozircha mijozlar yo‘q. Mijozlar sizni topishi uchun profilni to‘ldiring."
 
 msgid "No free slots"
 msgstr "Bo‘sh joy yo‘q"
+
+msgid "No links yet."
+msgstr "Hali havolalar yo‘q."
 
 msgid "No messages yet"
 msgstr "Hozircha xabar yo‘q"
@@ -624,6 +736,9 @@ msgstr "Eslatmalar yo‘q. Mavzuni to‘xtatganda vaqt tanlang — biz eslatamiz
 
 msgid "No results yet."
 msgstr "Hozircha natijalar yo‘q."
+
+msgid "No tests found."
+msgstr "Testlar topilmadi."
 
 msgid "None available"
 msgstr "Hech narsa yo‘q"
@@ -649,12 +764,22 @@ msgstr "Oktyabr"
 msgid "Okay"
 msgstr "Normal"
 
+msgid "One book or article per line."
+msgstr "Har qatorda bitta kitob yoki maqola."
+
 msgid ""
 "One option per line as “answer | points”, e.g. “Often | 2”. In a situation "
 "game add feedback: “answer | points | feedback”."
 msgstr ""
 "Har qatorda bitta variant: «javob | ball», masalan «Ko‘pincha | 2». Vaziyat "
 "o‘yinida izoh qo‘shing: «javob | ball | izoh»."
+
+msgid ""
+"One option per line as “answer | points”. Used by every question that has no"
+" options of its own."
+msgstr ""
+"Har qatorda bitta variant: “javob | ball”. O‘z variantlari bo‘lmagan barcha "
+"savollar uchun ishlatiladi."
 
 msgid "Only clients can choose a psychologist."
 msgstr "Faqat mijozlar psixolog tanlay oladi."
@@ -668,11 +793,20 @@ msgstr "Chatni ochish"
 msgid "Open studio"
 msgstr "Studiyani ochish"
 
+msgid "Open the link"
+msgstr "Havolani ochish"
+
 msgid "Or pick date and time"
 msgstr "Yoki sana va vaqtni tanlang"
 
 msgid "Or try a related topic:"
 msgstr "Yoki o‘xshash mavzuni sinab ko‘ring:"
+
+msgid "Other"
+msgstr "Boshqa"
+
+msgid "Other tests"
+msgstr "Boshqa testlar"
 
 msgid "Password"
 msgstr "Parol"
@@ -682,6 +816,9 @@ msgstr "Parolni tasdiqlang"
 
 msgid "Pause & remind me"
 msgstr "To‘xtatish va eslatish"
+
+msgid "Personality"
+msgstr "Shaxsiyat"
 
 msgid "Phone calendar"
 msgstr "Telefon kalendari"
@@ -711,6 +848,9 @@ msgid ""
 msgstr ""
 "To‘g‘ri %(username)s va parolni kiriting. Ikkala maydon ham katta-kichik "
 "harfni farqlaydi."
+
+msgid "Please enter your name."
+msgstr "Ismingizni kiriting."
 
 msgid "Please tell clients what you specialize in."
 msgstr "Mijozlarga mutaxassisligingizni ko‘rsating."
@@ -745,6 +885,12 @@ msgstr "Profil saqlandi."
 msgid "Progress"
 msgstr "Natija"
 
+msgid "Psychodiagnostics"
+msgstr "Psixodiagnostika"
+
+msgid "Psychodiagnostics catalogue"
+msgstr "Psixodiagnostika katalogi"
+
 msgid "Psychologist"
 msgstr "Psixolog"
 
@@ -765,6 +911,9 @@ msgstr "Haqiqiy psixologlar tayyorlagan mavzular, testlar va o‘yinlar."
 
 msgid "Published"
 msgstr "E’lon qilingan"
+
+msgid "QR code"
+msgstr "QR kod"
 
 msgid "Ready?"
 msgstr "Tayyormisiz?"
@@ -814,6 +963,9 @@ msgstr "Eslatmalar"
 msgid "Remove"
 msgstr "O‘chirish"
 
+msgid "Report"
+msgstr "Hisobot"
+
 msgid "Request"
 msgstr "So‘rov"
 
@@ -827,6 +979,12 @@ msgid "Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only."
 msgstr ""
 "Majburiy. 150 belgidan oshmasin. Faqat harflar, raqamlar va @/./+/-/_ "
 "belgilari."
+
+msgid "Result"
+msgstr "Natija"
+
+msgid "Results"
+msgstr "Natijalar"
 
 msgid "Resume"
 msgstr "Davom ettirish"
@@ -883,8 +1041,24 @@ msgstr "Salomlashing va nima ustida ishlashni xohlashingizni yozing."
 msgid "Scientific basis"
 msgstr "Ilmiy asos"
 
+msgid "Scientific methods"
+msgstr "Ilmiy metodikalar"
+
+msgid "Scientific sources"
+msgstr "Ilmiy manbalar"
+
+msgid ""
+"Scientific tests in one place. The result is calculated instantly, with a "
+"report you can save as PDF."
+msgstr ""
+"Ilmiy testlar bir joyda. Natija bir zumda hisoblanadi, hisobotni PDF qilib "
+"saqlash mumkin."
+
 msgid "Search"
 msgstr "Qidirish"
+
+msgid "Search a test…"
+msgstr "Test qidirish…"
 
 msgid "Search topics…"
 msgstr "Mavzularni qidirish…"
@@ -902,11 +1076,21 @@ msgstr ""
 msgid "Send"
 msgstr "Yuborish"
 
+msgid ""
+"Send one link to a class, course or team. Everyone takes the test, and the "
+"results come to you only."
+msgstr ""
+"Bitta havolani sinf, kurs yoki jamoaga yuboring. Hamma test topshiradi, "
+"natijalar faqat sizga keladi."
+
 msgid "Send request"
 msgstr "So‘rov yuborish"
 
 msgid "Seniors (60+)"
 msgstr "Keksalar (60+)"
+
+msgid "Sent by"
+msgstr "Yuboruvchi"
 
 msgid "September"
 msgstr "Sentyabr"
@@ -916,6 +1100,12 @@ msgstr "Eslatma qo‘yish"
 
 msgid "Show everyone"
 msgstr "Hammasini ko‘rsatish"
+
+msgid "Show it on the screen in class: students scan it with their phones."
+msgstr "Darsda ekranda ko‘rsating: talabalar telefoni bilan skanerlaydi."
+
+msgid "Show the result to the respondent"
+msgstr "Natijani topshiruvchiga ko‘rsatish"
 
 msgid "Sign up as a client or as a psychologist — it takes a minute."
 msgstr ""
@@ -976,6 +1166,9 @@ msgstr ""
 "Yarim yo‘lda to‘xtadingizmi? Vaqt tanlang, kalendarga qo‘shing — biz sizni "
 "qaytaramiz."
 
+msgid "Stress and anxiety"
+msgstr "Stress va xavotir"
+
 msgid "Studio (admin panel)"
 msgstr "Studiya (admin panel)"
 
@@ -1024,6 +1217,9 @@ msgstr "Test"
 msgid "Test completed"
 msgstr "Test yakunlandi"
 
+msgid "Test result"
+msgstr "Test natijasi"
+
 msgid "Test results"
 msgstr "Test natijalari"
 
@@ -1042,8 +1238,14 @@ msgstr "Topshirilgan testlar"
 msgid "Tests with clear results"
 msgstr "Aniq natijali testlar"
 
+msgid "Texts"
+msgstr "Matnlar"
+
 msgid "Th"
 msgstr "Pa"
+
+msgid "Thank you!"
+msgstr "Rahmat!"
 
 msgid "Thanks! Your mood is saved."
 msgstr "Rahmat! Kayfiyatingiz saqlandi."
@@ -1062,8 +1264,24 @@ msgstr "Suhbat yopildi."
 msgid "The lessons of this topic are based on these scientific sources:"
 msgstr "Ushbu mavzu darslari quyidagi ilmiy manbalarga asoslangan:"
 
+msgid "The link is closed"
+msgstr "Havola yopilgan"
+
+msgid "The link is closed. New answers are not accepted."
+msgstr "Havola yopildi. Yangi javoblar qabul qilinmaydi."
+
+msgid "The link is open again."
+msgstr "Havola yana ochildi."
+
+msgid "The link is ready. Send it to your group."
+msgstr "Havola tayyor. Uni guruhingizga yuboring."
+
 msgid "The password is too similar to the %(verbose_name)s."
 msgstr "Parol «%(verbose_name)s» ga juda o‘xshash."
+
+msgid ""
+"The result of a test is not a diagnosis. Discuss it with a psychologist."
+msgstr "Test natijasi tashxis emas. Uni psixolog bilan muhokama qiling."
 
 msgid "The scientific basis of the topic: one book or article per line."
 msgstr "Mavzuning ilmiy asosi: har bir qatorda bitta kitob yoki maqola."
@@ -1115,6 +1333,14 @@ msgstr ""
 "Bu psixolog hozir yangi mijozlarni qabul qilmayapti. Boshqa mutaxassisni "
 "tanlang."
 
+msgid "This test is taken through a psychologist's group link."
+msgstr "Bu test psixolog yuborgan guruh havolasi orqali topshiriladi."
+
+msgid ""
+"This test no longer accepts answers. Ask your psychologist for a new link."
+msgstr ""
+"Bu test endi javob qabul qilmaydi. Psixologingizdan yangi havola so‘rang."
+
 msgid "This topic has no steps yet."
 msgstr "Bu mavzuda hali qadamlar yo‘q."
 
@@ -1157,6 +1383,9 @@ msgid ""
 msgstr ""
 "Psixologlar tayyorlagan mavzular, testlar va o‘yinlar — o‘zingizni qadamma-"
 "qadam tushunishni o‘rganing."
+
+msgid "Total score"
+msgstr "Umumiy ball"
 
 msgid "Tu"
 msgstr "Se"
@@ -1228,6 +1457,9 @@ msgstr ""
 msgid "Well done!"
 msgstr "Barakalla!"
 
+msgid "What it measures"
+msgstr "Nimani o‘lchaydi"
+
 msgid "What to learn next"
 msgstr "Keyin nimani o‘rganish mumkin"
 
@@ -1289,6 +1521,18 @@ msgstr "Yosh guruhingiz"
 msgid "Your answer"
 msgstr "Sizning javobingiz"
 
+msgid ""
+"Your answers are confidential: only the psychologist who sent the link sees "
+"the result."
+msgstr ""
+"Javoblaringiz maxfiy: natijani faqat havolani yuborgan psixolog ko‘radi."
+
+msgid ""
+"Your answers have been sent to the psychologist. They will discuss the "
+"result with you."
+msgstr ""
+"Javoblaringiz psixologga yuborildi. U natijani siz bilan muhokama qiladi."
+
 msgid "Your password can’t be a commonly used password."
 msgstr "Parol keng tarqalgan parol bo‘lmasin."
 
@@ -1319,8 +1563,14 @@ msgstr "Natijangiz"
 msgid "about"
 msgstr "o‘zi haqida"
 
+msgid "accepting answers"
+msgstr "javoblar qabul qilinadi"
+
 msgid "accepts new clients"
 msgstr "yangi mijozlarni qabul qiladi"
+
+msgid "age"
+msgstr "yosh"
 
 msgid "age group"
 msgstr "yosh guruhi"
@@ -1331,11 +1581,26 @@ msgstr "javob"
 msgid "answer options"
 msgstr "javob variantlari"
 
+msgid "answer options for every question"
+msgstr "barcha savollar uchun javob variantlari"
+
+msgid "answers"
+msgstr "javob"
+
+msgid "area"
+msgstr "yo‘nalish"
+
+msgid "author of the method"
+msgstr "metodika muallifi"
+
 msgid "categories"
 msgstr "kategoriyalar"
 
 msgid "category"
 msgstr "kategoriya"
+
+msgid "class / group"
+msgstr "sinf / guruh"
 
 msgid "clients"
 msgstr "mijoz"
@@ -1358,6 +1623,12 @@ msgstr "sikllar"
 msgid "description"
 msgstr "tavsif"
 
+msgid "diagnostic result"
+msgstr "diagnostika natijasi"
+
+msgid "diagnostic results"
+msgstr "diagnostika natijalari"
+
 msgid "done"
 msgstr "bajarildi"
 
@@ -1376,6 +1647,21 @@ msgstr "yozilishlar"
 msgid "exhale (s)"
 msgstr "nafas chiqarish (s)"
 
+msgid "from (points)"
+msgstr "dan (ball)"
+
+msgid "full name"
+msgstr "F.I.Sh."
+
+msgid "group link"
+msgstr "guruh havolasi"
+
+msgid "group links"
+msgstr "guruh havolalari"
+
+msgid "group name"
+msgstr "guruh nomi"
+
 msgid "hold (s)"
 msgstr "ushlab turish (s)"
 
@@ -1385,6 +1671,12 @@ msgstr "belgi (emoji)"
 msgid "inhale (s)"
 msgstr "nafas olish (s)"
 
+msgid "instruction for the respondent"
+msgstr "topshiruvchi uchun yo‘riqnoma"
+
+msgid "interpretation and recommendations"
+msgstr "talqin va tavsiyalar"
+
 msgid "level"
 msgstr "daraja"
 
@@ -1393,6 +1685,9 @@ msgstr "maksimum"
 
 msgid "message"
 msgstr "xabar"
+
+msgid "methodology"
+msgstr "metodika"
 
 msgid "min"
 msgstr "daq"
@@ -1445,6 +1740,12 @@ msgstr "eslatmalar"
 msgid "result"
 msgstr "natija"
 
+msgid "result band"
+msgstr "natija oralig‘i"
+
+msgid "result bands"
+msgstr "natija oraliqlari"
+
 msgid "result: high score"
 msgstr "natija: yuqori ball"
 
@@ -1454,8 +1755,17 @@ msgstr "natija: past ball"
 msgid "result: medium score"
 msgstr "natija: o‘rta ball"
 
+msgid "reverse scored"
+msgstr "teskari hisoblanadi"
+
 msgid "role"
 msgstr "rol"
+
+msgid "scale"
+msgstr "shkala"
+
+msgid "scales"
+msgstr "shkalalar"
 
 msgid "scientific sources"
 msgstr "ilmiy manbalar"
@@ -1465,6 +1775,9 @@ msgstr "ball"
 
 msgid "short summary"
 msgstr "qisqa tavsif"
+
+msgid "show the result to the respondent"
+msgstr "natijani topshiruvchiga ko‘rsatish"
 
 msgid "situations"
 msgstr "vaziyat"
@@ -1508,6 +1821,9 @@ msgstr "test natijalari"
 msgid "title"
 msgstr "sarlavha"
 
+msgid "to (points)"
+msgstr "gacha (ball)"
+
 msgid "topic"
 msgstr "mavzu"
 
@@ -1522,6 +1838,9 @@ msgstr "foydalanuvchi"
 
 msgid "username"
 msgstr "foydalanuvchi nomi"
+
+msgid "users can take it themselves"
+msgstr "foydalanuvchilar o‘zi topshira oladi"
 
 msgid "verified psychologist"
 msgstr "tasdiqlangan psixolog"

@@ -41,6 +41,9 @@ msgstr "Принять"
 msgid "Accept to start working together. You will see this client's progress."
 msgstr "Примите, чтобы начать работу. Вы увидите прогресс клиента."
 
+msgid "Accepting answers"
+msgstr "Принимает ответы"
+
 msgid "Account"
 msgstr "Аккаунт"
 
@@ -77,6 +80,9 @@ msgstr "Все"
 
 msgid "All psychologists"
 msgstr "Все психологи"
+
+msgid "All results of the group"
+msgstr "Все результаты группы"
 
 msgid "All topics"
 msgstr "Все темы"
@@ -120,6 +126,9 @@ msgstr "Вы психолог?"
 
 msgid "August"
 msgstr "Август"
+
+msgid "Author of the method"
+msgstr "Автор методики"
 
 msgid "Average test score"
 msgstr "Средний результат тестов"
@@ -177,6 +186,9 @@ msgstr "Выбрать этого психолога"
 msgid "Choose your psychologist"
 msgstr "Выберите своего психолога"
 
+msgid "Class / group"
+msgstr "Класс / группа"
+
 msgid "Client"
 msgstr "Клиент"
 
@@ -192,8 +204,14 @@ msgstr "Закрыть"
 msgid "Close conversation"
 msgstr "Закрыть диалог"
 
+msgid "Close the link"
+msgstr "Закрыть ссылку"
+
 msgid "Close this conversation?"
 msgstr "Закрыть этот диалог?"
+
+msgid "Closed"
+msgstr "Закрыта"
 
 msgid "Comma separated, used to suggest related topics."
 msgstr "Через запятую — для подбора похожих тем."
@@ -237,11 +255,23 @@ msgstr "Продолжайте с того места, где остановил
 msgid "Continue your conversation in the private chat."
 msgstr "Продолжите разговор в личном чате."
 
+msgid "Copy"
+msgstr "Копировать"
+
 msgid "Course topic"
 msgstr "Тема курса"
 
+msgid "Create a group link"
+msgstr "Создать ссылку для группы"
+
+msgid "Create a new link"
+msgstr "Создать новую ссылку"
+
 msgid "Create account"
 msgstr "Создать аккаунт"
+
+msgid "Create link"
+msgstr "Создать ссылку"
 
 msgid "Create one"
 msgstr "Создать"
@@ -265,6 +295,9 @@ msgstr "Прогресс дня"
 msgid "Dashboard"
 msgstr "Кабинет"
 
+msgid "Date"
+msgstr "Дата"
+
 msgid "December"
 msgstr "Декабрь"
 
@@ -274,6 +307,9 @@ msgstr "Отклонить"
 msgid "Declined"
 msgstr "Отклонено"
 
+msgid "Details"
+msgstr "Подробнее"
+
 msgid ""
 "Discover yourself with tests, and practise solutions in interactive games."
 msgstr ""
@@ -281,6 +317,9 @@ msgstr ""
 
 msgid "Done"
 msgstr "Готово"
+
+msgid "Download PDF"
+msgstr "Скачать PDF"
 
 msgid "Draft"
 msgstr "Черновик"
@@ -300,6 +339,15 @@ msgstr "Изменить"
 msgid "Email"
 msgstr "Email"
 
+msgid "Emotional intelligence"
+msgstr "Эмоциональный интеллект"
+
+msgid "Empathy"
+msgstr "Эмпатия"
+
+msgid "Empty = total score."
+msgstr "Пусто = общий балл."
+
 msgid "Ended"
 msgstr "Завершено"
 
@@ -317,6 +365,9 @@ msgstr "Всё построено вокруг тем, которые готов
 msgid "Exhale"
 msgstr "Выдох"
 
+msgid "Export to Excel (CSV)"
+msgstr "Выгрузить в Excel (CSV)"
+
 msgid "February"
 msgstr "Февраль"
 
@@ -325,6 +376,9 @@ msgstr "Найдите специалиста для вашего возраст
 
 msgid "Find your topic"
 msgstr "Найдите свою тему"
+
+msgid "Finish the test"
+msgstr "Завершить тест"
 
 msgid "First name"
 msgstr "Имя"
@@ -337,6 +391,9 @@ msgstr "Игра с карточками"
 
 msgid "For any age"
 msgstr "Для любого возраста"
+
+msgid "For example: 2nd year, group 201"
+msgstr "Например: 2 курс, группа 201"
 
 msgid "For example: I often feel anxious before exams…"
 msgstr "Например: я часто волнуюсь перед экзаменами…"
@@ -358,6 +415,9 @@ msgstr "Пт"
 
 msgid "Fri"
 msgstr "Пт"
+
+msgid "Full name"
+msgstr "ФИО"
 
 msgid "Games"
 msgstr "Игры"
@@ -404,6 +464,15 @@ msgstr "Отличный выбор!"
 msgid "Great result!"
 msgstr "Отличный результат!"
 
+msgid "Group link"
+msgstr "Ссылка для группы"
+
+msgid "Group links"
+msgstr "Ссылки для групп"
+
+msgid "Group name"
+msgstr "Название группы"
+
 msgid "Groups"
 msgstr "Группы"
 
@@ -412,6 +481,9 @@ msgstr "Привет,"
 
 msgid "Helps us suggest psychologists who work with your age."
 msgstr "Поможет подобрать психологов, работающих с вашим возрастом."
+
+msgid "High"
+msgstr "Высокий"
 
 msgid "History"
 msgstr "История"
@@ -445,6 +517,10 @@ msgstr "Хочу узнать себя, проходить тесты и рас�
 
 msgid "I work with"
 msgstr "С кем я работаю"
+
+msgid ""
+"If off, the test is only available through a psychologist's group link."
+msgstr "Если выключено, тест доступен только по ссылке психолога для группы."
 
 msgid "In 3 days"
 msgstr "Через 3 дня"
@@ -494,6 +570,13 @@ msgstr "Последние результаты тестов"
 msgid "Learners"
 msgstr "Учеников"
 
+msgid ""
+"Leave empty to use the methodology's options. One option per line as “answer"
+" | points”."
+msgstr ""
+"Оставьте пустым, чтобы использовать варианты методики. По одному варианту в "
+"строке: «ответ | баллы»."
+
 msgid "Lesson"
 msgstr "Урок"
 
@@ -506,6 +589,9 @@ msgstr ""
 " одной в строке «лицевая | обратная». Игра-ситуация: вступление; ситуации "
 "добавляются как вопросы."
 
+msgid "Link for the group"
+msgstr "Ссылка для группы"
+
 msgid "Log in"
 msgstr "Войти"
 
@@ -514,6 +600,9 @@ msgstr "Выйти"
 
 msgid "Look and placement"
 msgstr "Вид и размещение"
+
+msgid "Low"
+msgstr "Низкий"
 
 msgid "Made to keep you motivated"
 msgstr "Создано, чтобы поддерживать мотивацию"
@@ -533,11 +622,20 @@ msgstr "Март"
 msgid "May"
 msgstr "Май"
 
+msgid "Medium"
+msgstr "Средний"
+
 msgid "Menu"
 msgstr "Меню"
 
 msgid "Messages"
 msgstr "Сообщения"
+
+msgid "Methodologies"
+msgstr "Методики"
+
+msgid "Methodology"
+msgstr "Методика"
 
 msgid "Mint"
 msgstr "Мята"
@@ -556,6 +654,12 @@ msgstr "Настроение за 14 дней"
 
 msgid "My clients"
 msgstr "Мои клиенты"
+
+msgid "My group links and results"
+msgstr "Мои ссылки и результаты"
+
+msgid "My links"
+msgstr "Мои ссылки"
 
 msgid "My psychologist"
 msgstr "Мой психолог"
@@ -596,11 +700,17 @@ msgstr "Ещё нет аккаунта?"
 msgid "No answers yet."
 msgstr "Ответов пока нет."
 
+msgid "No answers yet. Send the link or show the QR code to your group."
+msgstr "Ответов пока нет. Отправьте ссылку или покажите QR-код группе."
+
 msgid "No clients yet. Complete your profile so clients can find you."
 msgstr "Клиентов пока нет. Заполните профиль, чтобы вас нашли."
 
 msgid "No free slots"
 msgstr "Нет свободных мест"
+
+msgid "No links yet."
+msgstr "Ссылок пока нет."
 
 msgid "No messages yet"
 msgstr "Сообщений пока нет"
@@ -615,6 +725,9 @@ msgstr ""
 
 msgid "No results yet."
 msgstr "Результатов пока нет."
+
+msgid "No tests found."
+msgstr "Тесты не найдены."
 
 msgid "None available"
 msgstr "Недоступно"
@@ -640,12 +753,22 @@ msgstr "Октябрь"
 msgid "Okay"
 msgstr "Нормально"
 
+msgid "One book or article per line."
+msgstr "По одной книге или статье в строке."
+
 msgid ""
 "One option per line as “answer | points”, e.g. “Often | 2”. In a situation "
 "game add feedback: “answer | points | feedback”."
 msgstr ""
 "По одному варианту в строке: «ответ | баллы», например «Часто | 2». В игре-"
 "ситуации добавьте отзыв: «ответ | баллы | отзыв»."
+
+msgid ""
+"One option per line as “answer | points”. Used by every question that has no"
+" options of its own."
+msgstr ""
+"По одному варианту в строке: «ответ | баллы». Используется для всех вопросов"
+" без собственных вариантов."
 
 msgid "Only clients can choose a psychologist."
 msgstr "Выбрать психолога могут только клиенты."
@@ -659,11 +782,20 @@ msgstr "Открыть чат"
 msgid "Open studio"
 msgstr "Открыть студию"
 
+msgid "Open the link"
+msgstr "Открыть ссылку"
+
 msgid "Or pick date and time"
 msgstr "Или выберите дату и время"
 
 msgid "Or try a related topic:"
 msgstr "Или попробуйте похожую тему:"
+
+msgid "Other"
+msgstr "Другое"
+
+msgid "Other tests"
+msgstr "Другие тесты"
 
 msgid "Password"
 msgstr "Пароль"
@@ -673,6 +805,9 @@ msgstr "Подтверждение пароля"
 
 msgid "Pause & remind me"
 msgstr "Пауза и напоминание"
+
+msgid "Personality"
+msgstr "Личность"
 
 msgid "Phone calendar"
 msgstr "Календарь телефона"
@@ -702,6 +837,9 @@ msgid ""
 msgstr ""
 "Пожалуйста, введите правильные %(username)s и пароль. Оба поля могут быть "
 "чувствительны к регистру."
+
+msgid "Please enter your name."
+msgstr "Введите ваше имя."
 
 msgid "Please tell clients what you specialize in."
 msgstr "Укажите клиентам вашу специализацию."
@@ -735,6 +873,12 @@ msgstr "Профиль сохранён."
 msgid "Progress"
 msgstr "Прогресс"
 
+msgid "Psychodiagnostics"
+msgstr "Психодиагностика"
+
+msgid "Psychodiagnostics catalogue"
+msgstr "Каталог психодиагностики"
+
 msgid "Psychologist"
 msgstr "Психолог"
 
@@ -755,6 +899,9 @@ msgstr "Темы, тесты и игры, подготовленные наст�
 
 msgid "Published"
 msgstr "Опубликовано"
+
+msgid "QR code"
+msgstr "QR-код"
 
 msgid "Ready?"
 msgstr "Готовы?"
@@ -804,6 +951,9 @@ msgstr "Напоминания"
 msgid "Remove"
 msgstr "Удалить"
 
+msgid "Report"
+msgstr "Отчёт"
+
 msgid "Request"
 msgstr "Запрос"
 
@@ -817,6 +967,12 @@ msgid "Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only."
 msgstr ""
 "Обязательное поле. Не более 150 символов. Только буквы, цифры и символы "
 "@/./+/-/_."
+
+msgid "Result"
+msgstr "Результат"
+
+msgid "Results"
+msgstr "Результаты"
 
 msgid "Resume"
 msgstr "Продолжить"
@@ -873,8 +1029,24 @@ msgstr "Поздоровайтесь и опишите, над чем хотит
 msgid "Scientific basis"
 msgstr "Научная основа"
 
+msgid "Scientific methods"
+msgstr "Научные методики"
+
+msgid "Scientific sources"
+msgstr "Научные источники"
+
+msgid ""
+"Scientific tests in one place. The result is calculated instantly, with a "
+"report you can save as PDF."
+msgstr ""
+"Научные тесты в одном месте. Результат считается мгновенно, отчёт можно "
+"сохранить в PDF."
+
 msgid "Search"
 msgstr "Поиск"
+
+msgid "Search a test…"
+msgstr "Поиск теста…"
 
 msgid "Search topics…"
 msgstr "Поиск тем…"
@@ -891,11 +1063,21 @@ msgstr "Смотрите результаты, размышляйте и пол�
 msgid "Send"
 msgstr "Отправить"
 
+msgid ""
+"Send one link to a class, course or team. Everyone takes the test, and the "
+"results come to you only."
+msgstr ""
+"Отправьте одну ссылку классу, курсу или команде. Все проходят тест, а "
+"результаты видите только вы."
+
 msgid "Send request"
 msgstr "Отправить запрос"
 
 msgid "Seniors (60+)"
 msgstr "Пожилые (60+)"
+
+msgid "Sent by"
+msgstr "Отправитель"
 
 msgid "September"
 msgstr "Сентябрь"
@@ -905,6 +1087,12 @@ msgstr "Поставить напоминание"
 
 msgid "Show everyone"
 msgstr "Показать всех"
+
+msgid "Show it on the screen in class: students scan it with their phones."
+msgstr "Покажите на экране в классе: студенты сканируют его телефоном."
+
+msgid "Show the result to the respondent"
+msgstr "Показывать результат респонденту"
 
 msgid "Sign up as a client or as a psychologist — it takes a minute."
 msgstr "Зарегистрируйтесь как клиент или психолог — это займёт минуту."
@@ -964,6 +1152,9 @@ msgstr ""
 "Остановились на полпути? Выберите время, добавьте в календарь — и мы вас "
 "вернём."
 
+msgid "Stress and anxiety"
+msgstr "Стресс и тревожность"
+
 msgid "Studio (admin panel)"
 msgstr "Студия (админ-панель)"
 
@@ -1010,6 +1201,9 @@ msgstr "Тест"
 msgid "Test completed"
 msgstr "Тест пройден"
 
+msgid "Test result"
+msgstr "Результат теста"
+
 msgid "Test results"
 msgstr "Результаты теста"
 
@@ -1028,8 +1222,14 @@ msgstr "Тестов пройдено"
 msgid "Tests with clear results"
 msgstr "Тесты с понятным результатом"
 
+msgid "Texts"
+msgstr "Тексты"
+
 msgid "Th"
 msgstr "Чт"
+
+msgid "Thank you!"
+msgstr "Спасибо!"
 
 msgid "Thanks! Your mood is saved."
 msgstr "Спасибо! Настроение сохранено."
@@ -1047,8 +1247,24 @@ msgstr "Диалог закрыт."
 msgid "The lessons of this topic are based on these scientific sources:"
 msgstr "Уроки этой темы основаны на следующих научных источниках:"
 
+msgid "The link is closed"
+msgstr "Ссылка закрыта"
+
+msgid "The link is closed. New answers are not accepted."
+msgstr "Ссылка закрыта. Новые ответы не принимаются."
+
+msgid "The link is open again."
+msgstr "Ссылка снова открыта."
+
+msgid "The link is ready. Send it to your group."
+msgstr "Ссылка готова. Отправьте её группе."
+
 msgid "The password is too similar to the %(verbose_name)s."
 msgstr "Пароль слишком похож на %(verbose_name)s."
+
+msgid ""
+"The result of a test is not a diagnosis. Discuss it with a psychologist."
+msgstr "Результат теста — не диагноз. Обсудите его с психологом."
 
 msgid "The scientific basis of the topic: one book or article per line."
 msgstr "Научная основа темы: по одной книге или статье в строке."
@@ -1100,6 +1316,14 @@ msgstr ""
 "Этот психолог сейчас не принимает новых клиентов. Выберите другого "
 "специалиста."
 
+msgid "This test is taken through a psychologist's group link."
+msgstr "Этот тест проходят по ссылке, которую отправляет психолог."
+
+msgid ""
+"This test no longer accepts answers. Ask your psychologist for a new link."
+msgstr ""
+"Этот тест больше не принимает ответы. Попросите у психолога новую ссылку."
+
 msgid "This topic has no steps yet."
 msgstr "В этой теме пока нет шагов."
 
@@ -1141,6 +1365,9 @@ msgid ""
 "yourself step by step."
 msgstr ""
 "Темы, тесты и игры от психологов — учитесь понимать себя шаг за шагом."
+
+msgid "Total score"
+msgstr "Общий балл"
 
 msgid "Tu"
 msgstr "Вт"
@@ -1214,6 +1441,9 @@ msgstr ""
 msgid "Well done!"
 msgstr "Отлично!"
 
+msgid "What it measures"
+msgstr "Что измеряет"
+
 msgid "What to learn next"
 msgstr "Что изучить дальше"
 
@@ -1275,6 +1505,18 @@ msgstr "Ваша возрастная группа"
 msgid "Your answer"
 msgstr "Ваш ответ"
 
+msgid ""
+"Your answers are confidential: only the psychologist who sent the link sees "
+"the result."
+msgstr ""
+"Ваши ответы конфиденциальны: результат видит только психолог, отправивший "
+"ссылку."
+
+msgid ""
+"Your answers have been sent to the psychologist. They will discuss the "
+"result with you."
+msgstr "Ваши ответы отправлены психологу. Он обсудит результат с вами."
+
 msgid "Your password can’t be a commonly used password."
 msgstr "Пароль не должен быть слишком простым и распространённым."
 
@@ -1305,8 +1547,14 @@ msgstr "Ваш результат"
 msgid "about"
 msgstr "о себе"
 
+msgid "accepting answers"
+msgstr "принимает ответы"
+
 msgid "accepts new clients"
 msgstr "принимает новых клиентов"
+
+msgid "age"
+msgstr "возраст"
 
 msgid "age group"
 msgstr "возрастная группа"
@@ -1317,11 +1565,26 @@ msgstr "ответ"
 msgid "answer options"
 msgstr "варианты ответа"
 
+msgid "answer options for every question"
+msgstr "варианты ответа для всех вопросов"
+
+msgid "answers"
+msgstr "ответов"
+
+msgid "area"
+msgstr "направление"
+
+msgid "author of the method"
+msgstr "автор методики"
+
 msgid "categories"
 msgstr "категории"
 
 msgid "category"
 msgstr "категория"
+
+msgid "class / group"
+msgstr "класс / группа"
 
 msgid "clients"
 msgstr "клиентов"
@@ -1344,6 +1607,12 @@ msgstr "циклы"
 msgid "description"
 msgstr "описание"
 
+msgid "diagnostic result"
+msgstr "результат диагностики"
+
+msgid "diagnostic results"
+msgstr "результаты диагностики"
+
 msgid "done"
 msgstr "выполнено"
 
@@ -1362,6 +1631,21 @@ msgstr "записи"
 msgid "exhale (s)"
 msgstr "выдох (с)"
 
+msgid "from (points)"
+msgstr "от (баллов)"
+
+msgid "full name"
+msgstr "ФИО"
+
+msgid "group link"
+msgstr "ссылка для группы"
+
+msgid "group links"
+msgstr "ссылки для групп"
+
+msgid "group name"
+msgstr "название группы"
+
 msgid "hold (s)"
 msgstr "задержка (с)"
 
@@ -1371,6 +1655,12 @@ msgstr "иконка (эмодзи)"
 msgid "inhale (s)"
 msgstr "вдох (с)"
 
+msgid "instruction for the respondent"
+msgstr "инструкция для респондента"
+
+msgid "interpretation and recommendations"
+msgstr "интерпретация и рекомендации"
+
 msgid "level"
 msgstr "уровень"
 
@@ -1379,6 +1669,9 @@ msgstr "максимум"
 
 msgid "message"
 msgstr "сообщение"
+
+msgid "methodology"
+msgstr "методика"
 
 msgid "min"
 msgstr "мин"
@@ -1431,6 +1724,12 @@ msgstr "напоминания"
 msgid "result"
 msgstr "результат"
 
+msgid "result band"
+msgstr "диапазон результата"
+
+msgid "result bands"
+msgstr "диапазоны результатов"
+
 msgid "result: high score"
 msgstr "результат: высокий балл"
 
@@ -1440,8 +1739,17 @@ msgstr "результат: низкий балл"
 msgid "result: medium score"
 msgstr "результат: средний балл"
 
+msgid "reverse scored"
+msgstr "обратный подсчёт"
+
 msgid "role"
 msgstr "роль"
+
+msgid "scale"
+msgstr "шкала"
+
+msgid "scales"
+msgstr "шкалы"
 
 msgid "scientific sources"
 msgstr "научные источники"
@@ -1451,6 +1759,9 @@ msgstr "баллы"
 
 msgid "short summary"
 msgstr "краткое описание"
+
+msgid "show the result to the respondent"
+msgstr "показывать результат респонденту"
 
 msgid "situations"
 msgstr "ситуаций"
@@ -1494,6 +1805,9 @@ msgstr "результаты тестов"
 msgid "title"
 msgstr "заголовок"
 
+msgid "to (points)"
+msgstr "до (баллов)"
+
 msgid "topic"
 msgstr "тема"
 
@@ -1508,6 +1822,9 @@ msgstr "пользователь"
 
 msgid "username"
 msgstr "имя пользователя"
+
+msgid "users can take it themselves"
+msgstr "пользователи могут пройти сами"
 
 msgid "verified psychologist"
 msgstr "проверенный психолог"

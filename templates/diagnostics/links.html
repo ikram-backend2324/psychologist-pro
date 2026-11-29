@@ -1,0 +1,39 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "Group links" %}{% endblock %}
+{% block content %}
+<div class="container" style="padding-bottom:60px">
+  <div class="page-head reveal">
+    <span class="eyebrow"><span class="dot"></span>{% translate "For psychologists" %}</span>
+    <h1>{% translate "Group links" %}</h1>
+    <p>{% translate "Send one link to a class, course or team. Everyone takes the test, and the results come to you only." %}</p>
+  </div>
+  <div class="grid grid-2" style="align-items:start">
+    <form class="card reveal" method="post">{% csrf_token %}
+      <h3>➕ {% translate "Create a new link" %}</h3>
+      <div class="field" style="display:block;margin-top:12px"><label>{% translate "Methodology" %}</label>
+        <select name="methodology" required>
+          {% for m in methodologies %}<option value="{{ m.pk }}" {% if selected == m.pk|stringformat:"d" %}selected{% endif %}>{{ m.icon }} {{ m.title }}</option>{% endfor %}
+        </select>
+      </div>
+      <div class="field" style="display:block;margin-top:12px"><label>{% translate "Group name" %}</label>
+        <input type="text" name="title" maxlength="160" placeholder="{% translate 'For example: 2nd year, group 201' %}">
+      </div>
+      <label class="row" style="margin-top:12px;gap:8px"><input type="checkbox" name="show_result"> <span>{% translate "Show the result to the respondent" %}</span></label>
+      <button class="btn btn-primary btn-block" style="margin-top:16px" type="submit">{% translate "Create link" %}</button>
+    </form>
+    <div class="card reveal">
+      <h3>🔗 {% translate "My links" %}</h3>
+      {% for l in links %}
+        <a class="list-item" href="{% url 'diagnostics:link_detail' l.pk %}" style="display:flex;gap:10px;padding:12px 0;border-top:1px solid var(--border)">
+          <span>{{ l.methodology.icon }}</span>
+          <span><b>{{ l.title }}</b><br><span class="small muted">{{ l.methodology.title }} · {{ l.created_at|date:"d.m.Y" }}</span></span>
+          <span class="spacer"></span>
+          <span class="chip {% if l.is_active %}chip-success{% endif %}">{{ l.n }} {% translate "answers" %}</span>
+        </a>
+      {% empty %}
+        <p class="muted">{% translate "No links yet." %}</p>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}

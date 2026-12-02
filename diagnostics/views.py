@@ -94,7 +94,7 @@ def take_link(request, token):
     return _take(request, link.methodology, link)
 
 
-def result(request, pk):
+def _allowed_submission(request, pk):
     sub = get_object_or_404(Submission.objects.select_related("methodology", "link", "user"), pk=pk)
     user = request.user
     allowed = (
@@ -103,10 +103,26 @@ def result(request, pk):
     ) or pk in request.session.get(SESSION_KEY, [])
     if not allowed:
         raise PermissionDenied
+    return sub
+
+
+def result(request, pk):
+    sub = _allowed_submission(request, pk)
+    user = request.user
     is_specialist = user.is_authenticated and sub.link and sub.link.owner_id == user.id
     return render(request, "diagnostics/result.html", {
         "sub": sub, "m": sub.methodology, "rows": describe(sub), "is_specialist": is_specialist,
     })
+
+
+def result_pdf(request, pk):
+    from .pdf import build_pdf
+
+    sub = _allowed_submission(request, pk)
+    data = build_pdf(sub, describe(sub), request.build_absolute_uri("/"))
+    response = HttpResponse(data, content_type="application/pdf")
+    response["Content-Disposition"] = f'attachment; filename="ruhiyat-result-{sub.pk}.pdf"'
+    return response
 
 
 @login_required

@@ -40,7 +40,7 @@
     <div class="stage-actions no-print">
       {% if is_specialist %}<a class="btn" href="{% url 'diagnostics:link_detail' sub.link_id %}">← {% translate "All results of the group" %}</a>{% else %}<a class="btn" href="{% url 'diagnostics:catalog' %}">← {% translate "Other tests" %}</a>{% endif %}
       <span class="spacer"></span>
-      <button class="btn btn-primary" type="button" onclick="window.print()">📄 {% translate "Download PDF" %}</button>
+      <a class="btn btn-primary" href="{% url 'diagnostics:result_pdf' sub.pk %}">📄 {% translate "Download PDF" %}</a>
     </div>
   </div>
 </div>

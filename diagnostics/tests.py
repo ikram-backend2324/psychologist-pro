@@ -35,6 +35,10 @@ class DiagnosticsTests(TestCase):
         self.assertEqual(sub.raw["total"][:2], [16, 40])
         self.assertRedirects(resp, reverse("diagnostics:result", args=[sub.pk]))
         self.assertContains(self.client.get(resp.url), "16 / 40")
+        pdf = self.client.get(reverse("diagnostics:result_pdf", args=[sub.pk]))
+        self.assertEqual(pdf["Content-Type"], "application/pdf")
+        self.assertIn("attachment", pdf["Content-Disposition"])
+        self.assertTrue(pdf.content.startswith(b"%PDF"))
 
     def test_incomplete_answers_rejected(self):
         self.client.force_login(self.client_user)
@@ -60,6 +64,7 @@ class DiagnosticsTests(TestCase):
         sub = Submission.objects.get()
         self.assertEqual(sub.raw["total"][:2], [24, 40])
         self.assertEqual(self.client.get(reverse("diagnostics:result", args=[sub.pk])).status_code, 403)
+        self.assertEqual(self.client.get(reverse("diagnostics:result_pdf", args=[sub.pk])).status_code, 403)
 
         # Another user cannot see it either; the owner can, and can export it.
         self.client.force_login(self.client_user)

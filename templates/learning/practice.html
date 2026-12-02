@@ -8,6 +8,33 @@
     <p>{% translate "Take tests to learn about yourself, and play games that help you find a way through your problems." %}</p>
   </div>
 
+  {% if methods %}
+  <section class="reveal" style="margin:6px 0 30px">
+    <div class="row" style="align-items:flex-end;gap:12px;flex-wrap:wrap">
+      <div><h2 style="margin:0">🧩 {% translate "Psychodiagnostics" %}</h2><p class="muted" style="margin:4px 0 0">{% translate "Scientific tests with an instant report. Psychologists can send them to a whole group with one link." %}</p></div>
+      <span class="spacer"></span>
+      <a class="btn btn-soft btn-sm" href="{% url 'diagnostics:catalog' %}">{% translate "All scientific tests" %} →</a>
+    </div>
+    <div class="grid grid-3" style="margin-top:16px">
+      {% for m in methods %}
+        <div class="card card-hover practice-card">
+          <div class="practice-icon grad g-{{ m.color }}">{{ m.icon }}</div>
+          <div class="practice-body">
+            <span class="kind">{{ m.get_area_display }} · {{ m.question_count }} {% translate "questions" %}</span>
+            <h3>{{ m.title }}</h3>
+            <p class="small muted" style="margin-top:6px">{{ m.summary }}</p>
+          </div>
+          <div class="practice-foot" style="gap:8px;flex-wrap:wrap">
+            {% if m.is_self_test %}<a class="btn btn-primary btn-sm" href="{% url 'diagnostics:take' m.slug %}">{% translate "Take the test" %}</a>{% endif %}
+            {% if can_manage %}<a class="btn btn-soft btn-sm" href="{% url 'diagnostics:links' %}?m={{ m.pk }}">🔗 {% translate "Group link" %}</a>{% endif %}
+            <a class="btn btn-ghost btn-sm" href="{{ m.get_absolute_url }}">{% translate "Details" %}</a>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
   <div class="seg reveal" role="tablist" data-seg>
     <button class="on" data-filter="all" role="tab">✨ {% translate "All" %} <b>{{ total }}</b></button>
     <button data-filter="quiz" role="tab">📝 {% translate "Tests" %} <b>{{ tests|length }}</b></button>

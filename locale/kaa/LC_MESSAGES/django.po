@@ -85,6 +85,9 @@ msgstr "Barlıq psixologlar"
 msgid "All results of the group"
 msgstr "Topardıń barlıq nátiyjeleri"
 
+msgid "All scientific tests"
+msgstr "Barlıq ilimiy testler"
+
 msgid "All topics"
 msgstr "Barlıq temalar"
 
@@ -1049,6 +1052,13 @@ msgid ""
 msgstr ""
 "Ilimiy testler bir jerde. Nátiyje birden esaplanadı, esabattı PDF etip "
 "saqlawǵa boladı."
+
+msgid ""
+"Scientific tests with an instant report. Psychologists can send them to a "
+"whole group with one link."
+msgstr ""
+"Birden esabat beretuǵın ilimiy testler. Psixologlar olardı bir silteme "
+"arqalı pútkil toparǵa jibere aladı."
 
 msgid "Search"
 msgstr "Izlew"

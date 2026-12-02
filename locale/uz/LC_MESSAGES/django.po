@@ -86,6 +86,9 @@ msgstr "Barcha psixologlar"
 msgid "All results of the group"
 msgstr "Guruhning barcha natijalari"
 
+msgid "All scientific tests"
+msgstr "Barcha ilmiy testlar"
+
 msgid "All topics"
 msgstr "Barcha mavzular"
 
@@ -1053,6 +1056,13 @@ msgid ""
 msgstr ""
 "Ilmiy testlar bir joyda. Natija bir zumda hisoblanadi, hisobotni PDF qilib "
 "saqlash mumkin."
+
+msgid ""
+"Scientific tests with an instant report. Psychologists can send them to a "
+"whole group with one link."
+msgstr ""
+"Bir zumda hisobot beradigan ilmiy testlar. Psixologlar ularni bitta havola "
+"orqali butun guruhga yuborishi mumkin."
 
 msgid "Search"
 msgstr "Qidirish"

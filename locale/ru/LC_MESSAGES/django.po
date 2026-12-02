@@ -84,6 +84,9 @@ msgstr "Все психологи"
 msgid "All results of the group"
 msgstr "Все результаты группы"
 
+msgid "All scientific tests"
+msgstr "Все научные тесты"
+
 msgid "All topics"
 msgstr "Все темы"
 
@@ -1041,6 +1044,13 @@ msgid ""
 msgstr ""
 "Научные тесты в одном месте. Результат считается мгновенно, отчёт можно "
 "сохранить в PDF."
+
+msgid ""
+"Scientific tests with an instant report. Psychologists can send them to a "
+"whole group with one link."
+msgstr ""
+"Научные тесты с мгновенным отчётом. Психолог может отправить их всей группе "
+"одной ссылкой."
 
 msgid "Search"
 msgstr "Поиск"

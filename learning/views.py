@@ -78,6 +78,11 @@ def practice(request):
     for s in steps:
         s.done = s.id in done_ids
         s.score = scores.get(s.id)
+    # Scientific psychodiagnostic tests are shown here too: the app's "Tests" tab opens this page.
+    from diagnostics.models import Methodology
+    from diagnostics.views import can_manage
+
+    methods = Methodology.objects.filter(is_published=True).annotate(question_count=Count("questions"))
     return render(
         request,
         "learning/practice.html",
@@ -85,6 +90,8 @@ def practice(request):
             "tests": [s for s in steps if s.kind == Step.Kind.QUIZ],
             "games": [s for s in steps if s.kind in Step.GAME_KINDS],
             "total": len(steps),
+            "methods": methods,
+            "can_manage": can_manage(request.user),
         },
     )
 

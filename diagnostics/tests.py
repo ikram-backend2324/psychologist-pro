@@ -93,3 +93,9 @@ class DiagnosticsTests(TestCase):
             self.client.cookies["django_language"] = lang
             self.assertEqual(self.client.get(reverse("diagnostics:catalog")).status_code, 200)
             self.assertEqual(self.client.get(self.pss.get_absolute_url()).status_code, 200)
+
+    def test_practice_page_shows_diagnostics(self):
+        # The Android app's "Tests" tab opens /practice/, so the scientific tests must be listed there.
+        page = self.client.get(reverse("core:practice"))
+        self.assertContains(page, "PSS-10")
+        self.assertContains(page, reverse("diagnostics:catalog"))

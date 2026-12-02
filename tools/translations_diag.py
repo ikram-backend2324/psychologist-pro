@@ -73,6 +73,8 @@ DIAG_TRANSLATIONS = {
     "What it measures": ("Nimani o‘lchaydi", "Neni ólsheydi", "Что измеряет"),
     "Your answers are confidential: only the psychologist who sent the link sees the result.": ("Javoblaringiz maxfiy: natijani faqat havolani yuborgan psixolog ko‘radi.", "Juwaplarıńız qupıya: nátiyjeni tek siltemeni jibergen psixolog kóredi.", "Ваши ответы конфиденциальны: результат видит только психолог, отправивший ссылку."),
     "Your answers have been sent to the psychologist. They will discuss the result with you.": ("Javoblaringiz psixologga yuborildi. U natijani siz bilan muhokama qiladi.", "Juwaplarıńız psixologqa jiberildi. Ol nátiyjeni siz benen talqılaydı.", "Ваши ответы отправлены психологу. Он обсудит результат с вами."),
+    "All scientific tests": ("Barcha ilmiy testlar", "Barlıq ilimiy testler", "Все научные тесты"),
+    "Scientific tests with an instant report. Psychologists can send them to a whole group with one link.": ("Bir zumda hisobot beradigan ilmiy testlar. Psixologlar ularni bitta havola orqali butun guruhga yuborishi mumkin.", "Birden esabat beretuǵın ilimiy testler. Psixologlar olardı bir silteme arqalı pútkil toparǵa jibere aladı.", "Научные тесты с мгновенным отчётом. Психолог может отправить их всей группе одной ссылкой."),
     "accepting answers": ("javoblar qabul qilinadi", "juwaplar qabıl etiledi", "принимает ответы"),
     "age": ("yosh", "jas", "возраст"),
     "answer options for every question": ("barcha savollar uchun javob variantlari", "barlıq sorawlar ushın juwap variantları", "варианты ответа для всех вопросов"),

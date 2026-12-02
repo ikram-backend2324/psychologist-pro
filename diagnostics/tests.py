@@ -1,6 +1,7 @@
 from django.core.management import call_command
 from django.test import TestCase
 from django.urls import reverse
+from django.utils import timezone
 
 from accounts.models import User
 
@@ -74,6 +75,8 @@ class DiagnosticsTests(TestCase):
         self.assertContains(self.client.get(reverse("diagnostics:link_detail", args=[link.pk])), "Aziza")
         csv = self.client.get(reverse("diagnostics:link_detail", args=[link.pk]) + "?export=csv")
         self.assertIn("Aziza", csv.content.decode("utf-8"))
+        local = timezone.localtime(Submission.objects.get().created_at).strftime("%Y-%m-%d %H:%M")
+        self.assertIn(local, csv.content.decode("utf-8"))  # local time, not UTC
 
         # Closing the link stops new answers.
         self.client.post(reverse("diagnostics:link_toggle", args=[link.pk]))

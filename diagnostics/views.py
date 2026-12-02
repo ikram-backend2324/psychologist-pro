@@ -7,6 +7,7 @@ from django.core.exceptions import PermissionDenied
 from django.db.models import Count, Q
 from django.http import HttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
+from django.utils import timezone
 from django.utils.translation import gettext as _
 from django.views.decorators.http import require_POST
 
@@ -168,7 +169,7 @@ def _csv(link, subs):
     for s in subs:
         by_title = {r["title"]: r for r in s.rows}
         writer.writerow(
-            [s.created_at.strftime("%Y-%m-%d %H:%M"), s.display_name, s.group_name, s.age or ""]
+            [timezone.localtime(s.created_at).strftime("%Y-%m-%d %H:%M"), s.display_name, s.group_name, s.age or ""]
             + [f'{by_title[t]["score"]}/{by_title[t]["max"]}' if t in by_title else "" for t in titles]
             + [s.rows[0]["label"]]
         )
